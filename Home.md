@@ -1,1 +1,1 @@
-- [ ] my checklist item
+<!--- hidden --->
