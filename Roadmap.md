@@ -27,4 +27,6 @@ This is the official roadmap for DRUD ddev. It is currently being populated as p
 
 ## Previous Releases
 
-### v0.1
+### [v0.1](https://github.com/drud/ddev/milestone/2) (Base Drupal and WordPress Support)
+
+* Release [available here](https://github.com/drud/ddev/releases/tag/v0.1).
