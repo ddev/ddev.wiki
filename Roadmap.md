@@ -1,0 +1,1 @@
+This is an initial stub as per https://github.com/drud/ddev/issues/93#issuecomment-291168882.
