@@ -2,7 +2,12 @@ This is the official roadmap for DRUD ddev. It is currently being populated as p
 
 ## Planned Releases
 
-### v0.2
+### [v0.2](https://github.com/drud/ddev/milestone/2) (Base Import Functionality)
+
+* Archive import for Drupal 7, Drupal 8, and WordPress.
+* `describe` and `list` commands.
+* Public roadmap.
+* End-user documentation.
 
 ### v0.3
 
