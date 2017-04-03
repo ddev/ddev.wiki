@@ -24,17 +24,21 @@ This is the official roadmap for DRUD ddev. It is currently being populated as p
 * Performance analysis.
 * Usability analysis. 
 
-### v0.5
+## Future Releases
 
-### v0.6
+This section of the roadmap is more malleable and subject to change. Details TBD.
 
-### v0.7
+### v0.5 (Beta Release)
 
-### v1.0
+### v0.6 (Config and Container Customizations)
 
-### v1.1
+### v0.7 (Support and Feedback Strategies)
 
-### v1.2
+### v1.0 (Official Release)
+
+### v1.1 (Private Plugin Strategy & Support)
+
+### v1.2 (Provider Plugins)
 
 ## Previous Releases
 
