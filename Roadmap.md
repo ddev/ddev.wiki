@@ -24,21 +24,27 @@ This is the official roadmap for DRUD ddev. It is currently being populated as p
 * Performance analysis.
 * Usability analysis. 
 
-## Future Releases
+### [v0.5](https://github.com/drud/ddev/milestone/5) (Config and Container Customizations)
 
-This section of the roadmap is more malleable and subject to change. Details TBD.
+* Custom Container Support
+* DRUD Maintained Solr Container
+* Documentation on Extending
 
-### v0.5 (Beta Release)
+### [v0.6](https://github.com/drud/ddev/milestone/6) (Performance, Security, and Bugs)
 
-### v0.6 (Config and Container Customizations)
-
-### v0.7 (Support and Feedback Strategies)
+* Audits for Performance & Security
+* Tuning Performance Web/Database Image
+* Addressing Final Punchlist Pre-1.0
 
 ### v1.0 (Official Release)
 
 ### v1.1 (Private Plugin Strategy & Support)
 
 ### v1.2 (Provider Plugins)
+
+## Future Releases
+
+This section of the roadmap is more malleable and subject to change. Details TBD.
 
 ## Previous Releases
 
