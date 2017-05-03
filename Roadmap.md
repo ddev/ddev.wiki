@@ -14,7 +14,6 @@ This is the official roadmap for DRUD ddev. It is currently being populated as p
 
 * macOS installation and upgrade.
 * Decisions on Linux/Windows support.
-* Performance analysis.
 * Usability analysis. 
 
 ### [v0.5](https://github.com/drud/ddev/milestone/5) (Config and Container Customizations)
