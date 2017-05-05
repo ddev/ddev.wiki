@@ -32,23 +32,6 @@ This section of the roadmap is more malleable and subject to change. Details TBD
 
 ## Previous Releases
 
-### [v0.1](https://github.com/drud/ddev/milestone/2) (Base Drupal and WordPress Support)
-
-* Release [available here](https://github.com/drud/ddev/releases/tag/v0.1).
-
-### [v0.2](https://github.com/drud/ddev/milestone/2) (Base Import Functionality)
-
-* Archive import for Drupal 7, Drupal 8, and WordPress.
-* `describe` and `list` commands.
-* Public roadmap.
-* End-user documentation.
-
-### [v0.3](https://github.com/drud/ddev/milestone/3) (Build Out Local Dev Tools)
-
-* Inventory front and back end developer needs.
-* Clarify boundaries of what we support versus offload to end-user.
-* Database tools (phpMyAdmin and Sequel Pro).
-* Debugging tools.
-* Mail tools.
-
-Release [available here](https://github.com/drud/ddev/releases/tag/v0.2).
+* [v0.1](https://github.com/drud/ddev/milestone/2) (Base Drupal and WordPress Support). Release [available here](https://github.com/drud/ddev/releases/tag/v0.1).
+* [v0.2](https://github.com/drud/ddev/milestone/2) (Base Import Functionality). Release [available here](https://github.com/drud/ddev/releases/tag/v0.2).
+* [v0.3](https://github.com/drud/ddev/milestone/3) (Build Out Local Dev Tools). Release [available here](https://github.com/drud/ddev/releases/tag/v0.3).
