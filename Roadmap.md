@@ -4,9 +4,11 @@ This is the official roadmap for DRUD ddev. It is currently being populated as p
 
 ### [v0.4](https://github.com/drud/ddev/milestone/4) (Simplify Installation & Upgrade Processes)
 
-* macOS installation and upgrade.
-* Decisions on Linux/Windows support.
-* Usability analysis. 
+The overarching goal of this milestone is to make it easier for end-users to get up and running. Also, the work to date has largely focused on macOS users and we need a strategy to broaden the scope of this product to include the other major OSs, notably Windows and Linux.
+
+* Simplified installation script and instructions for macOS.
+* Decisions on Linux and Windows support.
+* Upgrade notifications and instructions.
 
 ### [v0.5](https://github.com/drud/ddev/milestone/5) (Config and Container Customizations)
 
