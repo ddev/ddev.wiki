@@ -4,7 +4,7 @@ This is the official roadmap for DRUD ddev. It is currently being populated as p
 
 ### [v0.4](https://github.com/drud/ddev/milestone/4) (Simplify Installation & Upgrade Processes)
 
-The overarching goal of this milestone is to make it easier for end-users to get up and running. Also, the work to date has largely focused on macOS users and we need a strategy to broaden the scope of this product to include the other major OSs, notably Windows and Linux.
+The intention of this milestone is to make it easy for end-users to get up running quickly. Also, the work to date has largely focused on macOS users and we need a strategy to broaden the scope of this product to include the other major OSs, notably Windows and Linux. To achieve this, we are focusing on the following:
 
 * Simplified installation script and instructions for macOS.
 * Decisions on Linux and Windows support.
@@ -12,14 +12,18 @@ The overarching goal of this milestone is to make it easier for end-users to get
 
 ### [v0.5](https://github.com/drud/ddev/milestone/5) (Config and Container Customizations)
 
+The intention of this milestone is to lay the foundation work necessary for end-users to achieve parity with external infrastructure (e.g. staging, QA, and/or production environments). Scope wise, this ability doesn't mean DRUD Tech is looking to maintain responsibility for maintaining container definitions for every possible hosting provider. This is more of a working proof of concept with documentation for end-users to extend to meet their specific requirements. Key areas of focus for this milestone are as follows:
+
 * Custom Container Support
 * DRUD Maintained Solr Container
 * Documentation on Extending
 
 ### [v0.6](https://github.com/drud/ddev/milestone/6) (Performance, Security, and Bugs)
 
-* Audits for Performance & Security
-* Tuning Performance Web/Database Image
+The intention of this milestone is to clean-up important loose ends prior to an official release. This includes performance audit to address any quick wins and a security audit to make sure we're adhering to best practices. There are also many bugs and enhancements that were filed but not yet prioritized, which we would like to complete at this time. Summarizing our key areas of focus:
+
+* Performance Audits and Follow-up Tuning
+* Security Audits and Follow-up Corrections
 * Addressing Final Punchlist Pre-1.0
 
 ### v1.0 (Official Release)
