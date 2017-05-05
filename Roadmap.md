@@ -37,13 +37,11 @@ The intention behind this release is more symbolic from the development side as 
 * Contributor license agreement.
 * Community and governance documentation complete.
 
-### v1.1 (Private Plugin Strategy & Support)
-
-### v1.2 (Provider Plugins)
-
 ## Future Releases
 
-This section of the roadmap is more malleable and subject to change. Details TBD.
+* v1.1 (Private Plugin Strategy & Support). The architectural decisions on how these will be implemented. Example provided.
+* v1.2 (Provider Plugins). Creation of two hosting provider plugins, one for Pantheon and one for DRUD Hosting.
+* v2.0 (GUI). Creation of a downloadable app to wrap the CLI for a more end-user friendly experience.
 
 ## Previous Releases
 
