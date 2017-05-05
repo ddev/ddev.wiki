@@ -1,4 +1,4 @@
-This is the official roadmap for DRUD ddev. It is currently being populated as per summary in this Github issue comment https://github.com/drud/ddev/issues/93#issuecomment-291168882.
+This is the official roadmap for DRUD ddev.
 
 ## Planned Releases
 
