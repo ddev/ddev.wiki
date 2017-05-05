@@ -2,14 +2,6 @@ This is the official roadmap for DRUD ddev. It is currently being populated as p
 
 ## Planned Releases
 
-### [v0.3](https://github.com/drud/ddev/milestone/3) (Build Out Local Dev Tools)
-
-* Inventory front and back end developer needs.
-* Clarify boundaries of what we support versus offload to end-user.
-* Database tools (phpMyAdmin and Sequel Pro).
-* Debugging tools.
-* Mail tools.
-
 ### [v0.4](https://github.com/drud/ddev/milestone/4) (Simplify Installation & Upgrade Processes)
 
 * macOS installation and upgrade.
@@ -50,5 +42,13 @@ This section of the roadmap is more malleable and subject to change. Details TBD
 * `describe` and `list` commands.
 * Public roadmap.
 * End-user documentation.
+
+### [v0.3](https://github.com/drud/ddev/milestone/3) (Build Out Local Dev Tools)
+
+* Inventory front and back end developer needs.
+* Clarify boundaries of what we support versus offload to end-user.
+* Database tools (phpMyAdmin and Sequel Pro).
+* Debugging tools.
+* Mail tools.
 
 Release [available here](https://github.com/drud/ddev/releases/tag/v0.2).
