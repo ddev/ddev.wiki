@@ -31,7 +31,7 @@ The intention of this milestone is to clean-up important loose ends prior to an 
 The intention behind this release is more symbolic from the development side as we turn our attention more towards community outreach and adoption before taking on the next development legs surrounding provider plugin implementation (to work with external hosting providers) and a GUI (to improve overall end-user experience). Areas of focus here are as follows:
 
 * Updates to the GitHub ddev project page.
-* End-user documentation.
+* End-user documentation (clean-up and enhancements).
 * End-user tutorials, howtos, screencasts, etc.
 * Contributor license agreement.
 * Community and governance documentation complete.
