@@ -6,9 +6,9 @@ This is the official development roadmap for DRUD ddev.
 
 The intention of this milestone is to make it easy for end-users to get up running quickly. Also, the work to date has largely focused on macOS users and we need a strategy to broaden the scope of this product to include the other major OSs, notably Windows and Linux. To achieve this, we are focusing on the following:
 
-* Simplified installation script and instructions for macOS.
-* Decisions on Linux and Windows support.
-* Upgrade notifications and instructions.
+* Simplified installation script and instructions for macOS
+* Decisions on Linux and Windows support
+* Upgrade notifications and instructions
 
 ### [v0.5](https://github.com/drud/ddev/milestone/5) (Config and Container Customizations)
 
@@ -30,11 +30,11 @@ The intention of this milestone is to clean-up important loose ends prior to an 
 
 The intention behind this release is more symbolic from the development side as we turn our attention more towards community outreach and adoption before taking on the next development legs surrounding provider plugin implementation (to work with external hosting providers) and a GUI (to improve overall end-user experience). Areas of focus here are as follows:
 
-* Updates to the GitHub ddev project page.
-* End-user documentation (clean-up and enhancements).
+* Updates to the GitHub ddev project page
+* End-user documentation (clean-up and enhancements)
 * End-user tutorials, howtos, screencasts, etc.
-* Contributor license agreement.
-* Community and governance documentation complete.
+* Contributor license agreement
+* Community and governance documentation complete
 
 ## Future Releases
 
