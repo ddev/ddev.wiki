@@ -35,6 +35,8 @@ The intention behind this release is more symbolic from the development side as 
 * End-user tutorials, howtos, screencasts, etc.
 * Contributor license agreement
 * Community and governance documentation complete
+* Improved Windows support and documentation
+* Expanding automated tests to include Fedora and Debian.
 
 ## Future Releases
 
