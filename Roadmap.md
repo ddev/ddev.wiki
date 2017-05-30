@@ -30,7 +30,7 @@ The intention of this milestone is to help meet a stated goal of "making the rig
 * Ensure Drupal/WordPress Content Folders Have Proper User/Group and Permissions
 * General Audit and Recommendation for Additional Issues
 
-### [v0.8](https://github.com/drud/ddev/milestone/10) (Final Touches & Bug Cleanup)
+### [v0.8](https://github.com/drud/ddev/milestone/10) (Minor Features & Bug Cleanup)
 
 The intention of this milestone is to clean-up important loose ends prior to an official release. Along the way, we have identified edge cases, bugs, ideas, etc. that we felt were important enough to capture but not distract from the focus of the earlier milestones. This is an opportunity to complete these items before our official 1.0. Summarizing our key areas of focus:
 
@@ -38,6 +38,14 @@ The intention of this milestone is to clean-up important loose ends prior to an 
 * Documentation: Update Missing / Out of Date Information
 * Decisions on pre/post hook functionality.
 * Prototype of Provider Plugins
+
+### [v0.9](https://github.com/drud/ddev/milestone/12) (Research and Architecture)
+
+The intention of this milestone is to address larger issues that require a bit of research, prototypes, and architecture in order to inform future decisions and features for the roadmap. Areas of focus include:
+
+* Removal of the nginx proxy front-end.
+* Pre/Post hook functionality
+* Nginx configurations per site
 
 ### [v1.0](https://github.com/drud/ddev/milestone/8) (Official Release)
 
