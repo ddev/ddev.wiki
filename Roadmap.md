@@ -2,14 +2,6 @@ This is the official development roadmap for DRUD ddev.
 
 ## Planned Releases
 
-### [v0.5](https://github.com/drud/ddev/milestone/5) (Config and Container Customizations)
-
-The intention of this milestone is to lay the foundation work necessary for end-users to achieve parity with external infrastructure (e.g. staging, QA, and/or production environments). Scope wise, this ability doesn't mean DRUD Tech is looking to maintain responsibility for maintaining container definitions for every possible hosting provider. This is more of a working proof of concept with documentation for end-users to extend to meet their specific requirements. Key areas of focus for this milestone are as follows:
-
-* Custom Container Support
-* DRUD Maintained Solr Container
-* Documentation on Extending
-
 ### [v0.6](https://github.com/drud/ddev/milestone/6) (Performance)
 
 The intention of this milestone is ensure end-users have a positive experience with the overall real and perceived performance of ddev while performing typical day to day tasks. At a minimum, ddev's performance should be on par (or better) than alternative solutions. Out of the box, ddev's containers should be right sized in terms of resources allocation and app/service configurations based on community accepted best practices. Performance should be testable (automated and manually) to ensure that as ddev's feature set increases that performance is not accidentily and unnecessarily sacrificied. Summarizing our key areas of focus:
@@ -71,3 +63,6 @@ The intention behind this release is more symbolic from the development side as 
 * [v0.2](https://github.com/drud/ddev/milestone/2) (Base Import Functionality). Release [available here](https://github.com/drud/ddev/releases/tag/v0.2).
 * [v0.3](https://github.com/drud/ddev/milestone/3) (Build Out Local Dev Tools). Release [available here](https://github.com/drud/ddev/releases/tag/v0.3).
 * [v0.4](https://github.com/drud/ddev/milestone/4) (Simplify Installation & Upgrade Processes). Release [available here](https://github.com/drud/ddev/releases/tag/v0.4).
+* [v0.5](https://github.com/drud/ddev/milestone/5) (Config and Container Customizations). Release [available here](https://github.com/drud/ddev/releases/tag/v0.5).
+
+
