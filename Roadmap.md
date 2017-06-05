@@ -4,7 +4,7 @@ This is the official development roadmap for DRUD ddev.
 
 ### [v0.6](https://github.com/drud/ddev/milestone/6) (Performance)
 
-The intention of this milestone is ensure end-users have a positive experience with the overall real and perceived performance of ddev while performing typical day to day tasks. At a minimum, ddev's performance should be on par (or better) than alternative solutions. Out of the box, ddev's containers should be right sized in terms of resources allocation and app/service configurations based on community accepted best practices. Performance should be testable (automated and manually) to ensure that as ddev's feature set increases that performance is not accidentily and unnecessarily sacrificied. Summarizing our key areas of focus:
+The intention of this milestone is to ensure end-users have a positive experience with the overall real and perceived performance of ddev while performing typical day to day tasks. At a minimum, ddev's performance should be on par (or better) than alternative solutions. Out of the box, ddev's containers should be right-sized in terms of resources allocation and app/service configurations based on community accepted best practices. Performance should be testable (automated and manually) to ensure that as ddev's feature set increases that performance is not accidentally and unnecessarily sacrificed. Summarizing our key areas of focus:
 
 * PHP, Webserver, and Database Audit/Tuning
 * Container Resource Audit and Tuning
