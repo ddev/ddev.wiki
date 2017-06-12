@@ -2,24 +2,6 @@ This is the official development roadmap for DRUD ddev.
 
 ## Planned Releases
 
-### [v0.6](https://github.com/drud/ddev/milestone/6) (Performance and Security)
-
-Performance: one intention of this milestone is to ensure end-users have a positive experience with the overall real and perceived performance of ddev while performing typical day to day tasks. At a minimum, ddev's performance should be on par (or better) than alternative solutions. Out of the box, ddev's containers should be right-sized in terms of resources allocation and app/service configurations based on community accepted best practices. Performance should be testable (automated and manually) to ensure that as ddev's feature set increases that performance is not accidentally and unnecessarily sacrificed. Summarizing our key areas of focus:
-
-* PHP, Webserver, and Database Audit/Tuning
-* Container Resource Audit and Tuning
-* File System Review
-* Competitor Performance Analysis
-* Test (Automated and Manual) & Instructions
-* Documentation (Our Results, What Drove Our Decisions, etc)
-
-The other intention of this milestone is to help meet a stated goal of "making the right decision the easiest." Security is often ignored or sacrificed to a competing need (speed, budget, functionality, etc), and we want to ensure that we are putting in proper safeguards by default. To that end, this milestone will focus auditing our current security practices and address issues that arise. Summarizing our key areas of focus:
-
-* Shared File Mount Permission Issues
-* Ensure Containers Are Not Running as Root by Default
-* Ensure Drupal/WordPress Content Folders Have Proper User/Group and Permissions
-* General Audit and Recommendation for Additional Issues
-
 ### [v0.7](https://github.com/drud/ddev/milestone/10) (Minor Features & Bug Cleanup)
 
 The intention of this milestone is to clean-up important loose ends prior to an official release. Along the way, we have identified edge cases, bugs, ideas, etc. that we felt were important enough to capture but not distract from the focus of the earlier milestones. This is an opportunity to complete these items before our official 1.0. Summarizing our key areas of focus:
@@ -62,5 +44,5 @@ The intention behind this release is more symbolic from the development side as 
 * [v0.3](https://github.com/drud/ddev/milestone/3) (Build Out Local Dev Tools). Release [available here](https://github.com/drud/ddev/releases/tag/v0.3).
 * [v0.4](https://github.com/drud/ddev/milestone/4) (Simplify Installation & Upgrade Processes). Release [available here](https://github.com/drud/ddev/releases/tag/v0.4).
 * [v0.5](https://github.com/drud/ddev/milestone/5) (Config and Container Customizations). Release [available here](https://github.com/drud/ddev/releases/tag/v0.5).
-
+* [v0.6](https://github.com/drud/ddev/milestone/6) (Performance and Security). Release [available here](https://github.com/drud/ddev/releases/tag/v0.6).
 
