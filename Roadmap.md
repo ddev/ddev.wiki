@@ -8,8 +8,6 @@ The intention of this milestone is to clean-up important loose ends prior to an 
 
 * Address Prioritized Bugs and Feature Enhancements
 * Documentation: Update Missing / Out of Date Information
-* Decisions on pre/post hook functionality.
-* Prototype of Provider Plugins
 
 ### [v0.8](https://github.com/drud/ddev/milestone/12) (Research and Architecture)
 
@@ -18,6 +16,7 @@ The intention of this milestone is to address larger issues that require a bit o
 * Removal of the nginx proxy front-end.
 * Pre/Post hook functionality
 * Nginx configurations per site
+* Prototype of Provider Plugins
 
 ### [v1.0](https://github.com/drud/ddev/milestone/8) (Official Release)
 
