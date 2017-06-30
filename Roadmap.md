@@ -10,8 +10,14 @@ The intention of this milestone is to address larger issues that require a bit o
 * Pre/Post hook functionality
 * Nginx configurations per site
 * Prototype of Provider Plugins
-* Persistent Storage
+* Persistent Database Storage
 * Extending External Services
+
+### [v0.9.0](https://github.com/drud/ddev/milestone/13) (Provider Plugins)
+
+The intention of this milestone is provide a functional provider plugin. Key aspects here include authentication, changes to app configuration files, storage of provider specific configuration, and the ability to import data (files and database) from one of multiple environments. Areas of focus include:
+
+* Pantheon Plugin
 
 ### [v1.0.0](https://github.com/drud/ddev/milestone/8) (Official Release)
 
@@ -28,7 +34,6 @@ The intention behind this release is more symbolic from the development side as 
 ## Future Releases
 
 * v1.1.0 (Private Plugin Strategy & Support). The architectural decisions on how these will be implemented. Example provided.
-* v1.2.0 (Provider Plugins). Creation of two hosting provider plugins, one for Pantheon and one for DRUD Hosting.
 * v2.0.0 (GUI). Creation of a downloadable app to wrap the CLI for a more end-user friendly experience.
 
 ## Previous Releases
@@ -39,4 +44,4 @@ The intention behind this release is more symbolic from the development side as 
 * [v0.4](https://github.com/drud/ddev/milestone/4) (Simplify Installation & Upgrade Processes). Release [available here](https://github.com/drud/ddev/releases/tag/v0.4).
 * [v0.5](https://github.com/drud/ddev/milestone/5) (Config and Container Customizations). Release [available here](https://github.com/drud/ddev/releases/tag/v0.5).
 * [v0.6](https://github.com/drud/ddev/milestone/6) (Performance and Security). Release [available here](https://github.com/drud/ddev/releases/tag/v0.6).
-* [v0.6](https://github.com/drud/ddev/milestone/10) (Minor Features & Bug Cleanup). Release [available here](https://github.com/drud/ddev/releases/tag/v0.7).
+* [v0.7](https://github.com/drud/ddev/milestone/10) (Minor Features & Bug Cleanup). Release [available here](https://github.com/drud/ddev/releases/tag/v0.7).
