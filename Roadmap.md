@@ -2,7 +2,7 @@ This is the official development roadmap for DRUD ddev.
 
 ## Planned Releases
 
-### [v0.8](https://github.com/drud/ddev/milestone/12) (Research and Architecture)
+### [v0.8.0](https://github.com/drud/ddev/milestone/12) (Research and Architecture)
 
 The intention of this milestone is to address larger issues that require a bit of research, prototypes, and architecture in order to inform future decisions and features for the roadmap. Areas of focus include:
 
@@ -10,8 +10,10 @@ The intention of this milestone is to address larger issues that require a bit o
 * Pre/Post hook functionality
 * Nginx configurations per site
 * Prototype of Provider Plugins
+* Persistent Storage
+* Extending External Services
 
-### [v1.0](https://github.com/drud/ddev/milestone/8) (Official Release)
+### [v1.0.0](https://github.com/drud/ddev/milestone/8) (Official Release)
 
 The intention behind this release is more symbolic from the development side as we turn our attention more towards community outreach and adoption before taking on the next development legs surrounding provider plugin implementation (to work with external hosting providers) and a GUI (to improve overall end-user experience). Areas of focus here are as follows:
 
@@ -25,9 +27,9 @@ The intention behind this release is more symbolic from the development side as 
 
 ## Future Releases
 
-* v1.1 (Private Plugin Strategy & Support). The architectural decisions on how these will be implemented. Example provided.
-* v1.2 (Provider Plugins). Creation of two hosting provider plugins, one for Pantheon and one for DRUD Hosting.
-* v2.0 (GUI). Creation of a downloadable app to wrap the CLI for a more end-user friendly experience.
+* v1.1.0 (Private Plugin Strategy & Support). The architectural decisions on how these will be implemented. Example provided.
+* v1.2.0 (Provider Plugins). Creation of two hosting provider plugins, one for Pantheon and one for DRUD Hosting.
+* v2.0.0 (GUI). Creation of a downloadable app to wrap the CLI for a more end-user friendly experience.
 
 ## Previous Releases
 
