@@ -6,12 +6,12 @@ This is the official development roadmap for DRUD ddev.
 
 The intention of this milestone is to address larger issues that require a bit of research, prototypes, and architecture in order to inform future decisions and features for the roadmap. Areas of focus include:
 
-* Removal of the nginx proxy front-end.
 * Pre/Post hook functionality
 * Nginx configurations per site
-* Prototype of Provider Plugins
-* Persistent Database Storage
-* Extending External Services
+* Prototype of provider plugins
+* Persistent database storage
+* Extending external services
+* Various minor fixes and enhancements
 
 ### [v0.9.0](https://github.com/drud/ddev/milestone/13) (Provider Plugins)
 
