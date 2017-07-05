@@ -2,7 +2,7 @@ This is the official development roadmap for DRUD ddev.
 
 ## Planned Releases
 
-### [v0.8.0](https://github.com/drud/ddev/milestone/12) (Research and Architecture)
+
 
 The intention of this milestone is to address larger issues that require a bit of research, prototypes, and architecture in order to inform future decisions and features for the roadmap. Areas of focus include:
 
@@ -45,3 +45,4 @@ The intention behind this release is more symbolic from the development side as 
 * [v0.5](https://github.com/drud/ddev/milestone/5) (Config and Container Customizations). Release [available here](https://github.com/drud/ddev/releases/tag/v0.5).
 * [v0.6](https://github.com/drud/ddev/milestone/6) (Performance and Security). Release [available here](https://github.com/drud/ddev/releases/tag/v0.6).
 * [v0.7](https://github.com/drud/ddev/milestone/10) (Minor Features & Bug Cleanup). Release [available here](https://github.com/drud/ddev/releases/tag/v0.7).
+* [v0.8](https://github.com/drud/ddev/milestone/12) (Research and Architecture). Release [available here](https://github.com/drud/ddev/releases/tag/v0.8).
