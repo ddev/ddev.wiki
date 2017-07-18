@@ -6,7 +6,8 @@ This is the official development roadmap for DRUD ddev.
 
 The intention of this milestone is to provide a functional provider plugin and pre/post hook functionality. Key aspects here include authentication, changes to app configuration files, storage of provider specific configuration, and the ability to import data (files and database) from one of multiple environments. Areas of focus include:
 
-* Pantheon Plugin
+* Pre/Post Hook Implementation and Documentation
+* Pantheon Plugin and Documentation
 
 ### [v1.0.0](https://github.com/drud/ddev/milestone/8) (Official Release)
 
