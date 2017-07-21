@@ -2,12 +2,6 @@ This is the official development roadmap for DRUD ddev.
 
 ## Planned Releases
 
-### [v0.9.0](https://github.com/drud/ddev/milestone/13) (Provider Plugins & Pre/Post Hooks)
-
-The intention of this milestone is to provide a functional provider plugin and pre/post hook functionality. Key aspects here include authentication, changes to app configuration files, storage of provider specific configuration, and the ability to import data (files and database) from one of multiple environments. Areas of focus include:
-
-* Pre/Post Hook Implementation and Documentation
-* Pantheon Plugin and Documentation
 
 ### [v1.0.0](https://github.com/drud/ddev/milestone/8) (Official Release)
 
@@ -36,3 +30,4 @@ The intention behind this release is more symbolic from the development side as 
 * [v0.6](https://github.com/drud/ddev/milestone/6) (Performance and Security). Release [available here](https://github.com/drud/ddev/releases/tag/v0.6).
 * [v0.7](https://github.com/drud/ddev/milestone/10) (Minor Features & Bug Cleanup). Release [available here](https://github.com/drud/ddev/releases/tag/v0.7).
 * [v0.8](https://github.com/drud/ddev/milestone/12) (Research and Architecture). Release [available here](https://github.com/drud/ddev/releases/tag/v0.8).
+* [v0.9](https://github.com/drud/ddev/milestone/13) (Provider Plugins & Pre/Post Hooks). Release [available here](https://github.com/drud/ddev/releases/tag/v0.9).
