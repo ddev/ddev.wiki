@@ -3,22 +3,79 @@ This is the official development roadmap for DRUD ddev.
 ## Planned Releases
 
 
-### [v1.0.0](https://github.com/drud/ddev/milestone/8) (Official Release)
+### [v1.0.0](https://github.com/drud/ddev/milestone/8) (Official Release & Semantic Versioning Commitment)
 
-The intention behind this release is more symbolic from the development side as we turn our attention more towards community outreach and adoption before taking on the next development legs surrounding provider plugin implementation (to work with external hosting providers) and a GUI (to improve overall end-user experience). Areas of focus here are as follows:
+The intention here is to officially transition into semver releases and workflow. To that end, here are high-level items that need decisions on because changing them will likely result in a backwards incompatible change that we’d need to wait for another major release (3.0.0) to support.
 
-* Updates to the GitHub ddev project page
-* End-user documentation (clean-up and enhancements)
-* End-user tutorials, howtos, screencasts, etc.
-* Contributor license agreement
-* Community and governance documentation complete
-* Improved Windows support and documentation
-* Expanding automated tests to include Fedora and Debian.
+* CMS Database configuration file decision (e.g. settings.php, wp-config.php, etc.)
+* Docker compose management decision for 2.0.0
+* Documentation and README.md accuracy.
+* Windows support decisions, particularly with BC implications
 
-## Future Releases
+### 1.1.0 Usage Statistics
 
-* v1.1.0 (Private Plugin Strategy & Support). The architectural decisions on how these will be implemented. Example provided.
-* v2.0.0 (GUI). Creation of a downloadable app to wrap the CLI for a more end-user friendly experience.
+The intention here is to get a better sense of overall usage as well as (optionally and with user permission) additional information that helps us more explicitly understand what features are used with regularity and what features are basically being ignored. This can help us inform decisions along the way as well as open up additional opportunities to provide data and feedback to end-users and customers as part of their own process improvements.
+
+* Ensure our user data privacy policy is explicitly published in the repository and in our documentation.
+* Generate, review, and approve our overall usage statistic strategy.
+* Basic statistics: overall daily usage with anonymized data. 
+* Advanced statistics: generate issues and assign to future milestones
+
+### 1.2.0 CMS Support
+
+The intention here is to expand beyond Drupal and WordPress and make it easy to add official support to other PHP based CMSs. This will initially expand to TYPO3, Backdrop, and a generic PHP starting point while also providing documentation and starting points for other communities to follow suit.
+Refactor app support to allow this to be more consistent.
+
+* TYPO3
+* Backdrop
+* PHP App (Base case w/progressive enhancement?)
+* Documentation on adding a new CMS
+* Performance evaluation and recommendations for file heavy CMS’s.
+* Documentation and tutorials for headless/de-coupled Drupal implementation.
+
+### 1.3.0 Configuration and Flexibility
+
+The intention here is to address areas where end-users want/need to configure different ranging from ports to environment variables. This could potentially be an unbounded set, so a lot of thought and care must be put into balancing this flexibility with our ability to support and ensure reliability and consistency.
+
+* Identification of additional end-user needs
+* Templates
+* Ngrok support
+* Documentation describing our overall posture on flexibility versus stability
+
+### 1.4.0 Provider Support Strategy
+
+The intention here is to expand our support beyond our initial release of Pantheon and ensure a more consistent interface so that it becomes easy to support and maintain connections to other popular CI/CD and hosting PaaS offerings. 
+
+* Container Strategy for CMS, Hosting Provider, and/or Service Combinations
+* Refactor Interface
+* Database / File targeting
+* DRUD hosting support.
+* Documentation on adding a new hosting provider
+
+### 1.5.0 Documentation Refactor
+
+This is a long overdue need. While the current documentation is indeed accurate and incrementally maintained, there are areas for improvement in terms of consistent in voice, the addition of examples (video and text), etc. Additionally, we need to pick an appropriate structure for housing ddev and ddev-ui documentation beside each other.
+
+* Readme.md
+* Read the Docs
+* Prep for GUI
+* Prep for ongoing changes
+
+### 1.6.0 Upgrade Path Strategy
+
+While this has not been a problem to date, we assume there will be a point in time where the user is large enough and people are dependent upon ddev for their day to day operations. To that end, we need to ensure that our release and upgrade paths strategies are both tenable for end-users/customers as well as our timelines. 
+* Improvements to our release notes, particularly for major releases.
+* Strategy for config.yml versioning and noting to end-users when updates are necessary.
+* Clarification on who maintains control over ddev, docker, and database connection files and configuration.
+* Newsletter and social media announcements.
+
+### 1.7.0 End to End Integration Review and Fixes
+
+In preparation for an official 2.0.0 release, the intention here is to address any issues with features not integrating well together, addressing bugs, completing a security audit, etc.
+
+### 2.0.0 GUI w/Packaging, Upgrades, etc
+
+The official release of ddev 2.0.0 alongside ddev-ui.
 
 ## Previous Releases
 
