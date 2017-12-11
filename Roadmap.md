@@ -34,3 +34,4 @@ The intention behind this release is more symbolic from the development side as 
 * [v0.9.1](https://github.com/drud/ddev/milestone/14) (Bug Fixes and Feature Enhancements). Release [available here](https://github.com/drud/ddev/releases/tag/v0.9.1).
 * [v0.9.2](https://github.com/drud/ddev/milestone/18) (Bug Fixes and Feature Enhancements). Release [available here](https://github.com/drud/ddev/releases/tag/v0.9.2).
 * [v0.9.3](https://github.com/drud/ddev/milestone/19) (Bug Fixes and Feature Enhancements). Release [available here](https://github.com/drud/ddev/releases/tag/v0.9.3).
+* [v0.10.0](https://github.com/drud/ddev/milestone/17) (SSL and JSON Output). Release [available here](https://github.com/drud/ddev/releases/tag/v0.10.0).
