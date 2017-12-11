@@ -31,3 +31,6 @@ The intention behind this release is more symbolic from the development side as 
 * [v0.7](https://github.com/drud/ddev/milestone/10) (Minor Features & Bug Cleanup). Release [available here](https://github.com/drud/ddev/releases/tag/v0.7).
 * [v0.8](https://github.com/drud/ddev/milestone/12) (Research and Architecture). Release [available here](https://github.com/drud/ddev/releases/tag/v0.8).
 * [v0.9](https://github.com/drud/ddev/milestone/13) (Provider Plugins & Pre/Post Hooks). Release [available here](https://github.com/drud/ddev/releases/tag/v0.9).
+* [v0.9.1](https://github.com/drud/ddev/milestone/14) (Bug Fixes and Feature Enhancements). Release [available here](https://github.com/drud/ddev/releases/tag/v0.9.1).
+* [v0.9.2](https://github.com/drud/ddev/milestone/18) (Bug Fixes and Feature Enhancements). Release [available here](https://github.com/drud/ddev/releases/tag/v0.9.2).
+* [v0.9.3](https://github.com/drud/ddev/milestone/19) (Bug Fixes and Feature Enhancements). Release [available here](https://github.com/drud/ddev/releases/tag/v0.9.3).
