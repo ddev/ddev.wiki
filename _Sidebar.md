@@ -1,1 +1,1 @@
-[Roadmap](/wiki/Roadmap)
+[Roadmap](wiki/Roadmap)
