@@ -92,3 +92,12 @@ The official release of ddev 2.0.0 alongside ddev-ui.
 * [v0.9.2](https://github.com/drud/ddev/milestone/18) (Bug Fixes and Feature Enhancements). Release [available here](https://github.com/drud/ddev/releases/tag/v0.9.2).
 * [v0.9.3](https://github.com/drud/ddev/milestone/19) (Bug Fixes and Feature Enhancements). Release [available here](https://github.com/drud/ddev/releases/tag/v0.9.3).
 * [v0.10.0](https://github.com/drud/ddev/milestone/17) (SSL and JSON Output). Release [available here](https://github.com/drud/ddev/releases/tag/v0.10.0).
+* [v0.11.0](https://github.com/drud/ddev/milestone/21) (Refactor, PHP version spec, Show domain). Release [available here](https://github.com/drud/ddev/releases/tag/v0.11.0).
+* [v0.12.0](https://github.com/drud/ddev/milestone/22) (TYPO3 & Drupal6 support, configuration of router ports). Release [available here](https://github.com/drud/ddev/releases/tag/v0.12.0).
+* [v0.13.0](https://github.com/drud/ddev/milestone/23) (Backdrop support). Release [available here](https://github.com/drud/ddev/releases/tag/v0.13.0).
+* [v0.14.0](https://github.com/drud/ddev/milestone/24) (Bugfixes, separate nginx configs). Release [available here](https://github.com/drud/ddev/releases/tag/v0.14.0).
+* [v0.15.0](https://github.com/drud/ddev/milestone/25) (Config override, improved logs, faster startup, Docroot detection). Release [available here](https://github.com/drud/ddev/releases/tag/v0.15.0).
+* [v0.15.1](https://github.com/drud/ddev/milestone/27) (Minor release, Docker Edge compatibility). Release [available here](https://github.com/drud/ddev/releases/tag/v0.15.1).
+* [v0.16.0](https://github.com/drud/ddev/milestone/26) (Performance). Release [available here](https://github.com/drud/ddev/releases/tag/v0.16.0).
+* [v0.17.0](https://github.com/drud/ddev/milestone/28) (Multiple project hostnames, bug fixes). Release [available here](https://github.com/drud/ddev/releases/tag/v0.17.0).
+* [v0.18.0](https://github.com/drud/ddev/milestone/29) (XDebug & Windows improvements, Upgrade Paths). Release [available here](https://github.com/drud/ddev/releases/tag/v0.18.0).
