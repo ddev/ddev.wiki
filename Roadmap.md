@@ -2,6 +2,7 @@ This is the official development roadmap for DRUD ddev.
 
 ## Planned Releases
 
+### [v0.19.0](https://github.com/drud/ddev/milestone/30)
 
 ### [v1.0.0](https://github.com/drud/ddev/milestone/8) (Official Release & Semantic Versioning Commitment)
 
@@ -21,19 +22,7 @@ The intention here is to get a better sense of overall usage as well as (optiona
 * Basic statistics: overall daily usage with anonymized data. 
 * Advanced statistics: generate issues and assign to future milestones
 
-### 1.2.0 CMS Support
-
-The intention here is to expand beyond Drupal and WordPress and make it easy to add official support to other PHP based CMSs. This will initially expand to TYPO3, Backdrop, and a generic PHP starting point while also providing documentation and starting points for other communities to follow suit.
-Refactor app support to allow this to be more consistent.
-
-* TYPO3
-* Backdrop
-* PHP App (Base case w/progressive enhancement?)
-* Documentation on adding a new CMS
-* Performance evaluation and recommendations for file heavy CMS’s.
-* Documentation and tutorials for headless/de-coupled Drupal implementation.
-
-### 1.3.0 Configuration and Flexibility
+### 1.2.0 Configuration and Flexibility
 
 The intention here is to address areas where end-users want/need to configure different ranging from ports to environment variables. This could potentially be an unbounded set, so a lot of thought and care must be put into balancing this flexibility with our ability to support and ensure reliability and consistency.
 
@@ -42,7 +31,7 @@ The intention here is to address areas where end-users want/need to configure di
 * Ngrok support
 * Documentation describing our overall posture on flexibility versus stability
 
-### 1.4.0 Provider Support Strategy
+### 1.3.0 Provider Support Strategy
 
 The intention here is to expand our support beyond our initial release of Pantheon and ensure a more consistent interface so that it becomes easy to support and maintain connections to other popular CI/CD and hosting PaaS offerings. 
 
@@ -52,7 +41,7 @@ The intention here is to expand our support beyond our initial release of Panthe
 * DRUD hosting support.
 * Documentation on adding a new hosting provider
 
-### 1.5.0 Documentation Refactor
+### 1.4.0 Documentation Refactor
 
 This is a long overdue need. While the current documentation is indeed accurate and incrementally maintained, there are areas for improvement in terms of consistent in voice, the addition of examples (video and text), etc. Additionally, we need to pick an appropriate structure for housing ddev and ddev-ui documentation beside each other.
 
@@ -61,15 +50,7 @@ This is a long overdue need. While the current documentation is indeed accurate 
 * Prep for GUI
 * Prep for ongoing changes
 
-### 1.6.0 Upgrade Path Strategy
-
-While this has not been a problem to date, we assume there will be a point in time where the user is large enough and people are dependent upon ddev for their day to day operations. To that end, we need to ensure that our release and upgrade paths strategies are both tenable for end-users/customers as well as our timelines. 
-* Improvements to our release notes, particularly for major releases.
-* Strategy for config.yml versioning and noting to end-users when updates are necessary.
-* Clarification on who maintains control over ddev, docker, and database connection files and configuration.
-* Newsletter and social media announcements.
-
-### 1.7.0 End to End Integration Review and Fixes
+### 1.5.0 End to End Integration Review and Fixes
 
 In preparation for an official 2.0.0 release, the intention here is to address any issues with features not integrating well together, addressing bugs, completing a security audit, etc.
 
