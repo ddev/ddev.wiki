@@ -10,10 +10,9 @@ The past several releases have been focused on reacting to user feedback after a
 
 The intention here is to officially transition into semver releases and workflow. To that end, here are high-level items that need decisions on because changing them will likely result in a backwards incompatible change that we’d need to wait for another major release (3.0.0) to support.
 
-* CMS Database configuration file decision (e.g. settings.php, wp-config.php, etc.)
-* Docker compose management decision for 2.0.0
-* Documentation and README.md accuracy.
-* Windows support decisions, particularly with BC implications
+* [Refactor import-files](https://github.com/drud/ddev/issues/666)
+* [Rename/Reorganize Top Level Commands](https://github.com/drud/ddev/issues/484)
+* [Move Project Metadata to a Database](https://github.com/drud/ddev/issues/642)
 
 ### 1.1.0 Usage Statistics
 
