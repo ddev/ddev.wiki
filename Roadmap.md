@@ -2,7 +2,9 @@ This is the official development roadmap for DRUD ddev.
 
 ## Planned Releases
 
-### [v0.19.0](https://github.com/drud/ddev/milestone/30)
+### [v0.19.0](https://github.com/drud/ddev/milestone/30) (General Bug Fixes & Enhancements)
+
+The past several releases have been focused on reacting to user feedback after a series of conferences and events as well as general adoption. Now with the increase of team members on the DDEV-Local project, we are returning back to a more focused approach to milestones that have more intention behind them. To that end, there may be 1-2 smaller milestones of this nature before officially cutting v1.0.0.
 
 ### [v1.0.0](https://github.com/drud/ddev/milestone/8) (Official Release & Semantic Versioning Commitment)
 
