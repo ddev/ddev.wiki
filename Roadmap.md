@@ -1,6 +1,6 @@
-This is the official development roadmap for DRUD ddev.
+This is the official development roadmap for DDEV-Local.
 
-## Planned Releases
+## Upcoming Releases
 
 ### [v0.19.0](https://github.com/drud/ddev/milestone/30) (General Bug Fixes & Enhancements)
 
@@ -14,50 +14,28 @@ The intention here is to officially transition into semver releases and workflow
 * [Rename/Reorganize Top Level Commands](https://github.com/drud/ddev/issues/484)
 * [Move Project Metadata to a Database](https://github.com/drud/ddev/issues/642)
 
-### 1.1.0 Usage Statistics
+## Future Releases
 
-The intention here is to get a better sense of overall usage as well as (optionally and with user permission) additional information that helps us more explicitly understand what features are used with regularity and what features are basically being ignored. This can help us inform decisions along the way as well as open up additional opportunities to provide data and feedback to end-users and customers as part of their own process improvements.
+Please note that the following is akin to fluid intentions that can be moved around and adapted instead of a rigid, waterfall planning approach. Additionally, some of these categories don’t necessarily need to go in sequence and can be pulled in or parallelized. To that end, work on a future milestone may occur at anytime while the overall milestone is kept open to track its overall status.
 
-* Ensure our user data privacy policy is explicitly published in the repository and in our documentation.
-* Generate, review, and approve our overall usage statistic strategy.
-* Basic statistics: overall daily usage with anonymized data. 
-* Advanced statistics: generate issues and assign to future milestones
+Current as of 2018-05-22:
+* v1.0.0 Semantic Versioning Support & DDEV-Local Project Database
+* v1.1.0 API Definitions: Local and Live
+* v1.2.0 Provider Plugin Refactor
+* v1.3.0 DDEV-Live Integration
+* v1.4.0 Error Reporting
+* v1.5.0 Container Matrix: CMS and Providers
+* v1.6.0 Configuration Audit and Enhancements
+* v1.7.0 Documentation Refactor
+* v1.8.0 Usage Statistics
+* v2.0.0 GUI
 
-### 1.2.0 Configuration and Flexibility
-
-The intention here is to address areas where end-users want/need to configure different ranging from ports to environment variables. This could potentially be an unbounded set, so a lot of thought and care must be put into balancing this flexibility with our ability to support and ensure reliability and consistency.
-
-* Identification of additional end-user needs
-* Templates
-* Ngrok support
-* Documentation describing our overall posture on flexibility versus stability
-
-### 1.3.0 Provider Support Strategy
-
-The intention here is to expand our support beyond our initial release of Pantheon and ensure a more consistent interface so that it becomes easy to support and maintain connections to other popular CI/CD and hosting PaaS offerings. 
-
-* Container Strategy for CMS, Hosting Provider, and/or Service Combinations
-* Refactor Interface
-* Database / File targeting
-* DRUD hosting support.
-* Documentation on adding a new hosting provider
-
-### 1.4.0 Documentation Refactor
-
-This is a long overdue need. While the current documentation is indeed accurate and incrementally maintained, there are areas for improvement in terms of consistent in voice, the addition of examples (video and text), etc. Additionally, we need to pick an appropriate structure for housing ddev and ddev-ui documentation beside each other.
-
-* Readme.md
-* Read the Docs
-* Prep for GUI
-* Prep for ongoing changes
-
-### 1.5.0 End to End Integration Review and Fixes
-
-In preparation for an official 2.0.0 release, the intention here is to address any issues with features not integrating well together, addressing bugs, completing a security audit, etc.
-
-### 2.0.0 GUI w/Packaging, Upgrades, etc
-
-The official release of ddev 2.0.0 alongside ddev-ui.
+It’s also worth noting that we’re also pragmatic regarding other bugs, features, and requests that don’t fit neatly into these milestones or categories. The following is a list of ongoing issues that will be addressed in or around the bigger initiatives:
+* Documentation updates
+* Bugs, regressions, and minor enhancements
+* Escalated client requests
+* Tooling improvements
+* Smaller, one-off features
 
 ## Previous Releases
 
