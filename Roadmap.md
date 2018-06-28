@@ -58,3 +58,4 @@ It’s also worth noting that we’re also pragmatic regarding other bugs, featu
 * [v0.17.0](https://github.com/drud/ddev/milestone/28) (Multiple project hostnames, bug fixes). Release [available here](https://github.com/drud/ddev/releases/tag/v0.17.0).
 * [v0.18.0](https://github.com/drud/ddev/milestone/29) (XDebug & Windows improvements, Upgrade Paths). Release [available here](https://github.com/drud/ddev/releases/tag/v0.18.0).
 * [v0.19.0](https://github.com/drud/ddev/milestone/30) (Windows 10 Home, TYPO3_CONTEXT). Release [available here](https://github.com/drud/ddev/releases/tag/v0.19.0).
+* [v0.20.0](https://github.com/drud/ddev/milestone/31) (Sudo Commands, Settings Management). Release [available here](https://github.com/drud/ddev/releases/tag/v0.20.0).
