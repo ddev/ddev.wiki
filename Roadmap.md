@@ -50,4 +50,4 @@ It’s also worth noting that we’re also pragmatic regarding other bugs, featu
 * [v0.18.0](https://github.com/drud/ddev/milestone/29) (XDebug & Windows improvements, Upgrade Paths). Release [available here](https://github.com/drud/ddev/releases/tag/v0.18.0).
 * [v0.19.0](https://github.com/drud/ddev/milestone/30) (Windows 10 Home, TYPO3_CONTEXT). Release [available here](https://github.com/drud/ddev/releases/tag/v0.19.0).
 * [v0.20.0](https://github.com/drud/ddev/milestone/31) (Sudo Commands, Settings Management). Release [available here](https://github.com/drud/ddev/releases/tag/v0.20.0).
-* v1.0.0](https://github.com/drud/ddev/milestone/8) (Official Release & Semantic Versioning Commitment). Release [available here](https://github.com/drud/ddev/releases/tag/v1.0.0).
+* [v1.0.0](https://github.com/drud/ddev/milestone/8) (Official Release & Semantic Versioning Commitment). Release [available here](https://github.com/drud/ddev/releases/tag/v1.0.0).
