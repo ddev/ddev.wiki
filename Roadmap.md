@@ -2,20 +2,11 @@ This is the official development roadmap for DDEV-Local.
 
 ## Upcoming Releases
 
-### [v1.0.0](https://github.com/drud/ddev/milestone/8) (Official Release & Semantic Versioning Commitment)
-
-The intention here is to officially transition into semver releases and workflow. To that end, here are high-level items that need decisions on because changing them will likely result in a backwards incompatible change that we’d need to wait for another major release (3.0.0) to support.
-
-* [Refactor import-files](https://github.com/drud/ddev/issues/666)
-* [Rename/Reorganize Top Level Commands](https://github.com/drud/ddev/issues/484)
-* [Move Project Metadata to a Database](https://github.com/drud/ddev/issues/642)
-
 ## Future Releases
 
 Please note that the following is akin to fluid intentions that can be moved around and adapted instead of a rigid, waterfall planning approach. Additionally, some of these categories don’t necessarily need to go in sequence and can be pulled in or parallelized. To that end, work on a future milestone may occur at anytime while the overall milestone is kept open to track its overall status.
 
-Current as of 2018-05-22:
-* v1.0.0 Semantic Versioning Support & DDEV-Local Project Database
+Current as of 2018-07-23:
 * v1.1.0 API Definitions: Local and Live
 * v1.2.0 Provider Plugin Refactor
 * v1.3.0 DDEV-Live Integration
@@ -59,3 +50,4 @@ It’s also worth noting that we’re also pragmatic regarding other bugs, featu
 * [v0.18.0](https://github.com/drud/ddev/milestone/29) (XDebug & Windows improvements, Upgrade Paths). Release [available here](https://github.com/drud/ddev/releases/tag/v0.18.0).
 * [v0.19.0](https://github.com/drud/ddev/milestone/30) (Windows 10 Home, TYPO3_CONTEXT). Release [available here](https://github.com/drud/ddev/releases/tag/v0.19.0).
 * [v0.20.0](https://github.com/drud/ddev/milestone/31) (Sudo Commands, Settings Management). Release [available here](https://github.com/drud/ddev/releases/tag/v0.20.0).
+* v1.0.0](https://github.com/drud/ddev/milestone/8) (Official Release & Semantic Versioning Commitment). Release [available here](https://github.com/drud/ddev/releases/tag/v1.0.0).
