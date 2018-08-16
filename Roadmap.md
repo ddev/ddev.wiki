@@ -25,29 +25,29 @@ It’s also worth noting that we’re also pragmatic regarding other bugs, featu
 
 ## Previous Releases
 
-* [v0.1](https://github.com/drud/ddev/milestone/2) (Base Drupal and WordPress Support). Release [available here](https://github.com/drud/ddev/releases/tag/v0.1).
-* [v0.2](https://github.com/drud/ddev/milestone/2) (Base Import Functionality). Release [available here](https://github.com/drud/ddev/releases/tag/v0.2).
-* [v0.3](https://github.com/drud/ddev/milestone/3) (Build Out Local Dev Tools). Release [available here](https://github.com/drud/ddev/releases/tag/v0.3).
-* [v0.4](https://github.com/drud/ddev/milestone/4) (Simplify Installation & Upgrade Processes). Release [available here](https://github.com/drud/ddev/releases/tag/v0.4).
-* [v0.5](https://github.com/drud/ddev/milestone/5) (Config and Container Customizations). Release [available here](https://github.com/drud/ddev/releases/tag/v0.5).
-* [v0.6](https://github.com/drud/ddev/milestone/6) (Performance and Security). Release [available here](https://github.com/drud/ddev/releases/tag/v0.6).
-* [v0.7](https://github.com/drud/ddev/milestone/10) (Minor Features & Bug Cleanup). Release [available here](https://github.com/drud/ddev/releases/tag/v0.7).
-* [v0.8](https://github.com/drud/ddev/milestone/12) (Research and Architecture). Release [available here](https://github.com/drud/ddev/releases/tag/v0.8).
-* [v0.9](https://github.com/drud/ddev/milestone/13) (Provider Plugins & Pre/Post Hooks). Release [available here](https://github.com/drud/ddev/releases/tag/v0.9).
-* [v0.9.1](https://github.com/drud/ddev/milestone/14) (Bug Fixes and Feature Enhancements). Release [available here](https://github.com/drud/ddev/releases/tag/v0.9.1).
-* [v0.9.2](https://github.com/drud/ddev/milestone/18) (Bug Fixes and Feature Enhancements). Release [available here](https://github.com/drud/ddev/releases/tag/v0.9.2).
-* [v0.9.3](https://github.com/drud/ddev/milestone/19) (Bug Fixes and Feature Enhancements). Release [available here](https://github.com/drud/ddev/releases/tag/v0.9.3).
-* [v0.10.0](https://github.com/drud/ddev/milestone/17) (SSL and JSON Output). Release [available here](https://github.com/drud/ddev/releases/tag/v0.10.0).
-* [v0.11.0](https://github.com/drud/ddev/milestone/21) (Refactor, PHP version spec, Show domain). Release [available here](https://github.com/drud/ddev/releases/tag/v0.11.0).
-* [v0.12.0](https://github.com/drud/ddev/milestone/22) (TYPO3 & Drupal6 support, configuration of router ports). Release [available here](https://github.com/drud/ddev/releases/tag/v0.12.0).
-* [v0.13.0](https://github.com/drud/ddev/milestone/23) (Backdrop support). Release [available here](https://github.com/drud/ddev/releases/tag/v0.13.0).
-* [v0.14.0](https://github.com/drud/ddev/milestone/24) (Bugfixes, separate nginx configs). Release [available here](https://github.com/drud/ddev/releases/tag/v0.14.0).
-* [v0.15.0](https://github.com/drud/ddev/milestone/25) (Config override, improved logs, faster startup, Docroot detection). Release [available here](https://github.com/drud/ddev/releases/tag/v0.15.0).
-* [v0.15.1](https://github.com/drud/ddev/milestone/27) (Minor release, Docker Edge compatibility). Release [available here](https://github.com/drud/ddev/releases/tag/v0.15.1).
-* [v0.16.0](https://github.com/drud/ddev/milestone/26) (Performance). Release [available here](https://github.com/drud/ddev/releases/tag/v0.16.0).
-* [v0.17.0](https://github.com/drud/ddev/milestone/28) (Multiple project hostnames, bug fixes). Release [available here](https://github.com/drud/ddev/releases/tag/v0.17.0).
-* [v0.18.0](https://github.com/drud/ddev/milestone/29) (XDebug & Windows improvements, Upgrade Paths). Release [available here](https://github.com/drud/ddev/releases/tag/v0.18.0).
-* [v0.19.0](https://github.com/drud/ddev/milestone/30) (Windows 10 Home, TYPO3_CONTEXT). Release [available here](https://github.com/drud/ddev/releases/tag/v0.19.0).
-* [v0.20.0](https://github.com/drud/ddev/milestone/31) (Sudo Commands, Settings Management). Release [available here](https://github.com/drud/ddev/releases/tag/v0.20.0).
-* [v1.0.0](https://github.com/drud/ddev/milestone/8) (Official Release & Semantic Versioning Commitment). Release [available here](https://github.com/drud/ddev/releases/tag/v1.0.0).
+* [v0.1](https://github.com/drud/ddev/milestone/1?closed=1) (Base Drupal and WordPress Support). Release [available here](https://github.com/drud/ddev/releases/tag/v0.1).
+* [v0.2](https://github.com/drud/ddev/milestone/2?closed=1) (Base Import Functionality). Release [available here](https://github.com/drud/ddev/releases/tag/v0.2).
+* [v0.3](https://github.com/drud/ddev/milestone/3?closed=1) (Build Out Local Dev Tools). Release [available here](https://github.com/drud/ddev/releases/tag/v0.3).
+* [v0.4](https://github.com/drud/ddev/milestone/4?closed=1) (Simplify Installation & Upgrade Processes). Release [available here](https://github.com/drud/ddev/releases/tag/v0.4).
+* [v0.5](https://github.com/drud/ddev/milestone/5?closed=1) (Config and Container Customizations). Release [available here](https://github.com/drud/ddev/releases/tag/v0.5).
+* [v0.6](https://github.com/drud/ddev/milestone/6?closed=1) (Performance and Security). Release [available here](https://github.com/drud/ddev/releases/tag/v0.6).
+* [v0.7](https://github.com/drud/ddev/milestone/10?closed=1) (Minor Features & Bug Cleanup). Release [available here](https://github.com/drud/ddev/releases/tag/v0.7).
+* [v0.8](https://github.com/drud/ddev/milestone/12?closed=1) (Research and Architecture). Release [available here](https://github.com/drud/ddev/releases/tag/v0.8).
+* [v0.9](https://github.com/drud/ddev/milestone/13?closed=1) (Provider Plugins & Pre/Post Hooks). Release [available here](https://github.com/drud/ddev/releases/tag/v0.9).
+* [v0.9.1](https://github.com/drud/ddev/milestone/14?closed=1) (Bug Fixes and Feature Enhancements). Release [available here](https://github.com/drud/ddev/releases/tag/v0.9.1).
+* [v0.9.2](https://github.com/drud/ddev/milestone/18?closed=1) (Bug Fixes and Feature Enhancements). Release [available here](https://github.com/drud/ddev/releases/tag/v0.9.2).
+* [v0.9.3](https://github.com/drud/ddev/milestone/19?closed=1) (Bug Fixes and Feature Enhancements). Release [available here](https://github.com/drud/ddev/releases/tag/v0.9.3).
+* [v0.10.0](https://github.com/drud/ddev/milestone/17?closed=1) (SSL and JSON Output). Release [available here](https://github.com/drud/ddev/releases/tag/v0.10.0).
+* [v0.11.0](https://github.com/drud/ddev/milestone/21?closed=1) (Refactor, PHP version spec, Show domain). Release [available here](https://github.com/drud/ddev/releases/tag/v0.11.0).
+* [v0.12.0](https://github.com/drud/ddev/milestone/22?closed=1) (TYPO3 & Drupal6 support, configuration of router ports). Release [available here](https://github.com/drud/ddev/releases/tag/v0.12.0).
+* [v0.13.0](https://github.com/drud/ddev/milestone/23?closed=1) (Backdrop support). Release [available here](https://github.com/drud/ddev/releases/tag/v0.13.0).
+* [v0.14.0](https://github.com/drud/ddev/milestone/24?closed=1) (Bugfixes, separate nginx configs). Release [available here](https://github.com/drud/ddev/releases/tag/v0.14.0).
+* [v0.15.0](https://github.com/drud/ddev/milestone/25?closed=1) (Config override, improved logs, faster startup, Docroot detection). Release [available here](https://github.com/drud/ddev/releases/tag/v0.15.0).
+* [v0.15.1](https://github.com/drud/ddev/milestone/27?closed=1) (Minor release, Docker Edge compatibility). Release [available here](https://github.com/drud/ddev/releases/tag/v0.15.1).
+* [v0.16.0](https://github.com/drud/ddev/milestone/26?closed=1) (Performance). Release [available here](https://github.com/drud/ddev/releases/tag/v0.16.0).
+* [v0.17.0](https://github.com/drud/ddev/milestone/28?closed=1) (Multiple project hostnames, bug fixes). Release [available here](https://github.com/drud/ddev/releases/tag/v0.17.0).
+* [v0.18.0](https://github.com/drud/ddev/milestone/29?closed=1) (XDebug & Windows improvements, Upgrade Paths). Release [available here](https://github.com/drud/ddev/releases/tag/v0.18.0).
+* [v0.19.0](https://github.com/drud/ddev/milestone/30?closed=1) (Windows 10 Home, TYPO3_CONTEXT). Release [available here](https://github.com/drud/ddev/releases/tag/v0.19.0).
+* [v0.20.0](https://github.com/drud/ddev/milestone/31?closed=1) (Sudo Commands, Settings Management). Release [available here](https://github.com/drud/ddev/releases/tag/v0.20.0).
+* [v1.0.0](https://github.com/drud/ddev/milestone/8?closed=1) (Official Release & Semantic Versioning Commitment). Release [available here](https://github.com/drud/ddev/releases/tag/v1.0.0).
 * [v1.1.0](https://github.com/drud/ddev/milestone/32?closed=1) (Snapshots, hostname removal, Drush on host, Docker 18.06). Release [available here](https://github.com/drud/ddev/releases/tag/v1.1.0).
