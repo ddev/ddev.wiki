@@ -51,3 +51,4 @@ It’s also worth noting that we’re also pragmatic regarding other bugs, featu
 * [v0.20.0](https://github.com/drud/ddev/milestone/31?closed=1) (Sudo Commands, Settings Management). Release [available here](https://github.com/drud/ddev/releases/tag/v0.20.0).
 * [v1.0.0](https://github.com/drud/ddev/milestone/8?closed=1) (Official Release & Semantic Versioning Commitment). Release [available here](https://github.com/drud/ddev/releases/tag/v1.0.0).
 * [v1.1.0](https://github.com/drud/ddev/milestone/32?closed=1) (Snapshots, hostname removal, Drush on host, Docker 18.06). Release [available here](https://github.com/drud/ddev/releases/tag/v1.1.0).
+* [v1.1.1](https://github.com/drud/ddev/milestone/36?closed=1) (Fix for Migration Issues in v1.1.0). Release [available here](https://github.com/drud/ddev/releases/tag/v1.1.1).
