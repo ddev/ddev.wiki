@@ -6,15 +6,11 @@ This is the official development roadmap for DDEV-Local.
 
 Please note that the following is akin to fluid intentions that can be moved around and adapted instead of a rigid, waterfall planning approach. Additionally, some of these categories don’t necessarily need to go in sequence and can be pulled in or parallelized. To that end, work on a future milestone may occur at anytime while the overall milestone is kept open to track its overall status.
 
-Current as of 2018-07-23:
-* v1.2.0 Provider Plugin Refactor
-* v1.3.0 DDEV-Live Integration
-* v1.4.0 Error Reporting
-* v1.5.0 Container Matrix: CMS and Providers
-* v1.6.0 Configuration Audit and Enhancements
-* v1.7.0 Documentation Refactor
-* v1.8.0 Usage Statistics
-* v2.0.0 GUI
+Current as of 2018-09-12:
+* Improve tests to use created CMS projects
+* Quicksprint
+* Platform plugin integration
+* Performance
 
 It’s also worth noting that we’re also pragmatic regarding other bugs, features, and requests that don’t fit neatly into these milestones or categories. The following is a list of ongoing issues that will be addressed in or around the bigger initiatives:
 * Documentation updates
@@ -52,3 +48,4 @@ It’s also worth noting that we’re also pragmatic regarding other bugs, featu
 * [v1.0.0](https://github.com/drud/ddev/milestone/8?closed=1) (Official Release & Semantic Versioning Commitment). Release [available here](https://github.com/drud/ddev/releases/tag/v1.0.0).
 * [v1.1.0](https://github.com/drud/ddev/milestone/32?closed=1) (Snapshots, hostname removal, Drush on host, Docker 18.06). Release [available here](https://github.com/drud/ddev/releases/tag/v1.1.0).
 * [v1.1.1](https://github.com/drud/ddev/milestone/36?closed=1) (Fix for Migration Issues in v1.1.0). Release [available here](https://github.com/drud/ddev/releases/tag/v1.1.1).
+* [v1.1.2](https://github.com/drud/ddev/milestone/33?closed=1) (Apache support). Release [available here](https://github.com/drud/ddev/releases/tag/v1.2.0).
