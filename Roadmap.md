@@ -49,4 +49,4 @@ It’s also worth noting that we’re also pragmatic regarding other bugs, featu
 * [v1.1.0](https://github.com/drud/ddev/milestone/32?closed=1) (Snapshots, hostname removal, Drush on host, Docker 18.06). Release [available here](https://github.com/drud/ddev/releases/tag/v1.1.0).
 * [v1.1.1](https://github.com/drud/ddev/milestone/36?closed=1) (Fix for Migration Issues in v1.1.0). Release [available here](https://github.com/drud/ddev/releases/tag/v1.1.1).
 * [v1.1.2](https://github.com/drud/ddev/milestone/33?closed=1) (Apache support). Release [available here](https://github.com/drud/ddev/releases/tag/v1.2.0).
-* [v1.1.2](https://github.com/drud/ddev/milestone/15?closed=1) (MariaDB 10.2, Full Apache Support, Improved Logs, Pull Command Options). Release [available here](https://github.com/drud/ddev/releases/tag/v1.3.0).
+* [v1.1.3](https://github.com/drud/ddev/milestone/15?closed=1) (MariaDB 10.2, Full Apache Support, Improved Logs, Pull Command Options). Release [available here](https://github.com/drud/ddev/releases/tag/v1.3.0).
