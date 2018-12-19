@@ -6,11 +6,16 @@ This is the official development roadmap for DDEV-Local.
 
 Please note that the following is akin to fluid intentions that can be moved around and adapted instead of a rigid, waterfall planning approach. Additionally, some of these categories don’t necessarily need to go in sequence and can be pulled in or parallelized. To that end, work on a future milestone may occur at anytime while the overall milestone is kept open to track its overall status.
 
-Current as of 2018-09-12:
-* Improve tests to use created CMS projects
-* Quicksprint
-* Platform plugin integration
-* Performance
+Current as of 2018-12-19:
+* smaller web image, custom image, stop bloat
+* push to ddev-Live
+* quicksprint support
+* improve tests
+* Spread out to other CMSs and dev environments
+* Packaging for Windows and Linux
+* Finish release creation work
+* Engage current and other communities about features they'd like to see
+* Automating container builds
 
 It’s also worth noting that we’re also pragmatic regarding other bugs, features, and requests that don’t fit neatly into these milestones or categories. The following is a list of ongoing issues that will be addressed in or around the bigger initiatives:
 * Documentation updates
@@ -50,3 +55,5 @@ It’s also worth noting that we’re also pragmatic regarding other bugs, featu
 * [v1.1.1](https://github.com/drud/ddev/milestone/36?closed=1) (Fix for Migration Issues in v1.1.0). Release [available here](https://github.com/drud/ddev/releases/tag/v1.1.1).
 * [v1.1.2](https://github.com/drud/ddev/milestone/33?closed=1) (Apache support). Release [available here](https://github.com/drud/ddev/releases/tag/v1.2.0).
 * [v1.1.3](https://github.com/drud/ddev/milestone/15?closed=1) (MariaDB 10.2, Full Apache Support, Improved Logs, Pull Command Options). Release [available here](https://github.com/drud/ddev/releases/tag/v1.3.0).
+* [v1.1.4](https://github.com/drud/ddev/milestone/7?closed=1) (Minor fixes, large macOS uids, docker-compose min version). Release [available here](https://github.com/drud/ddev/releases/tag/v1.4.0).
+* [v1.1.5](https://github.com/drud/ddev/milestone/20?closed=1) (PHP & MariaDB Versions, Experimental MacOS Webcache, Improved Windows Composer Symlinks). Release [available here](https://github.com/drud/ddev/releases/tag/v1.5.0).
