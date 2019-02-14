@@ -58,3 +58,4 @@ It’s also worth noting that we’re also pragmatic regarding other bugs, featu
 * [v1.4.0](https://github.com/drud/ddev/milestone/7?closed=1) (Minor fixes, large macOS uids, docker-compose min version). Release [available here](https://github.com/drud/ddev/releases/tag/v1.4.0).
 * [v1.5.0](https://github.com/drud/ddev/milestone/20?closed=1) (PHP & MariaDB Versions, Experimental MacOS Webcache, Improved Windows Composer Symlinks). Release [available here](https://github.com/drud/ddev/releases/tag/v1.5.0).
 * [v1.5.2](https://github.com/drud/ddev/milestone/9?closed=1) (linuxbrew, ghostscript, php-apcu). Release [available here](https://github.com/drud/ddev/releases/tag/v1.5.2).
+* [v1.6.0](https://github.com/drud/ddev/milestone/40?closed=1) (NFS mounting, Chocolatey for Windows). Release [available here](https://github.com/drud/ddev/releases/tag/v1.6.0).
