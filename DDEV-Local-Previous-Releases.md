@@ -1,29 +1,3 @@
-This is the official development roadmap for DDEV-Local.
-
-## Upcoming Releases
-
-## Future Releases
-
-Please note that the following is akin to fluid intentions that can be moved around and adapted instead of a rigid, waterfall planning approach. Additionally, some of these categories don’t necessarily need to go in sequence and can be pulled in or parallelized. To that end, work on a future milestone may occur at anytime while the overall milestone is kept open to track its overall status.
-
-Current as of 2018-12-19:
-* smaller web image, custom image, stop bloat
-* push to ddev-Live
-* quicksprint support
-* improve tests
-* Spread out to other CMSs and dev environments
-* Packaging for Windows and Linux
-* Finish release creation work
-* Engage current and other communities about features they'd like to see
-* Automating container builds
-
-It’s also worth noting that we’re also pragmatic regarding other bugs, features, and requests that don’t fit neatly into these milestones or categories. The following is a list of ongoing issues that will be addressed in or around the bigger initiatives:
-* Documentation updates
-* Bugs, regressions, and minor enhancements
-* Escalated client requests
-* Tooling improvements
-* Smaller, one-off features
-
 ## Previous Releases
 
 * [v0.1](https://github.com/drud/ddev/milestone/1?closed=1) (Base Drupal and WordPress Support). Release [available here](https://github.com/drud/ddev/releases/tag/v0.1).
@@ -59,3 +33,4 @@ It’s also worth noting that we’re also pragmatic regarding other bugs, featu
 * [v1.5.0](https://github.com/drud/ddev/milestone/20?closed=1) (PHP & MariaDB Versions, Experimental MacOS Webcache, Improved Windows Composer Symlinks). Release [available here](https://github.com/drud/ddev/releases/tag/v1.5.0).
 * [v1.5.2](https://github.com/drud/ddev/milestone/9?closed=1) (linuxbrew, ghostscript, php-apcu). Release [available here](https://github.com/drud/ddev/releases/tag/v1.5.2).
 * [v1.6.0](https://github.com/drud/ddev/milestone/40?closed=1) (NFS mounting, Chocolatey for Windows). Release [available here](https://github.com/drud/ddev/releases/tag/v1.6.0).
+* [v1.7.1](https://github.com/drud/ddev/milestone/41?closed=1) (config.local.yaml, static host ports for containers). Release [available here](https://github.com/drud/ddev/releases/tag/v1.7.1).
