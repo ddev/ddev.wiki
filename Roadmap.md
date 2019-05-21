@@ -1,1 +1,22 @@
-This is where the roadmap will belong when we get it going again! As of May, 2019 this is a priority.
+This roadmap for DDEV-Local is intended to answer what we hear from our wonderful community of users. If you have lobbying for a favorite item or think things should be reprioritized, just lobby in the [issue queue](https://github.com/drud/ddev/issues). We listen. Or talk to us in any of the [support locations](https://ddev.readthedocs.io/en/stable/#support)
+
+These items are listed in loose priority order, so you can expect the top items to show up in nearer releases. We regularly fix bugs that are annoying our users, so only new features show up on this list.
+
+## v1.9:
+- [ ] [Contrib-pointers for additional Services and techniques](https://github.com/drud/ddev/issues/1474): We want to make another place for the outstanding content and pointers and applications that our users are developing. This will probably be a contrib repository for ddev.
+- [ ] [NFS Setup Security Review](#1474): More docs and improved NFS setup scripts so people can think clearly and plan carefully for how they're using NFS with ddev.
+- [ ] [Use DNS to provide name resolution when internet available](https://github.com/drud/ddev/issues/416)
+- [ ] [Manage ddev project list in ~/.ddev/global_config.yaml](https://github.com/drud/ddev/issues/642): Since the beginning of ddev `ddev list` and everything that depended on it couldn't work if the project was shut down. This should fix that.
+- [ ] [Allow specifying a target container for hook execution](https://github.com/drud/ddev/issues/1038)
+
+## v1.10:
+- [ ] [Hook system overhaul](https://github.com/drud/ddev/issues/1372)
+- [ ] [Allow user additions to .bashrc, store bash history, copy gitconfig](https://github.com/drud/ddev/issues/926): These are intended to make it more comfortable for the user to work inside the web container.
+- [ ] [Support ngrok to allow web access remotely](https://github.com/drud/ddev/issues/375)
+- [ ] [Add "ddev mysql" command](https://github.com/drud/ddev/issues/1551)
+- [ ] [Add shutdown, poweroff, cleanup commands and hints](https://github.com/drud/ddev/issues/1588)
+
+## v1.11 and beyond
+- [ ] [Rework containers to provide a "real" user inside container](https://github.com/drud/ddev/issues/1403)
+- [ ] [Provide "ddev debug dockercheck" command](https://github.com/drud/ddev/issues/1443)
+- [ ] [Allow omitting the db container](https://github.com/drud/ddev/issues/1490)
