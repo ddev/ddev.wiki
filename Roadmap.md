@@ -10,7 +10,7 @@ These items are listed in loose priority order, so you can expect the top items 
 - [ ] [Allow specifying a target container for hook execution](https://github.com/drud/ddev/issues/1038)
 
 ## v1.10:
-- [ ] Improved instrumentation with [segment](https://segment.com/): @dstol is advocating for segment as better than Sentry (or in addition to Sentry). Statistics: Monthly active users, Conversion ratio, How much revenue do customers represent.
+- [ ] Improved instrumentation with [segment](https://segment.com/): @unn is advocating for segment as better than Sentry (or in addition to Sentry). Statistics: Monthly active users, Conversion ratio
 - [ ] [Hook system overhaul](https://github.com/drud/ddev/issues/1372)
 - [ ] [Allow user additions to .bashrc, store bash history, copy gitconfig](https://github.com/drud/ddev/issues/926): These are intended to make it more comfortable for the user to work inside the web container.
 - [ ] [Support ngrok to allow web access remotely](https://github.com/drud/ddev/issues/375)
