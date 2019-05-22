@@ -1,4 +1,4 @@
-This roadmap for DDEV-Local is intended to answer what we hear from our wonderful community of users. If you have lobbying for a favorite item or think things should be reprioritized, just lobby in the [issue queue](https://github.com/drud/ddev/issues). We listen. Or talk to us in any of the [support locations](https://ddev.readthedocs.io/en/stable/#support)
+This roadmap for DDEV-Local is intended to answer what we hear from our wonderful community of users. If you have lobbying for a favorite item or think things should be re-prioritized, just lobby in the [issue queue](https://github.com/drud/ddev/issues). We listen. Or talk to us in any of the [support locations](https://ddev.readthedocs.io/en/stable/#support).
 
 These items are listed in loose priority order, so you can expect the top items to show up in nearer releases. We regularly fix bugs that are annoying our users, so only new features show up on this list.
 
