@@ -8,17 +8,18 @@ These items are listed in loose priority order, so you can expect the top items 
 - [ ] [Use DNS to provide name resolution when internet available](https://github.com/drud/ddev/issues/416)
 - [ ] [Manage ddev project list in ~/.ddev/global_config.yaml](https://github.com/drud/ddev/issues/642): Since the beginning of ddev `ddev list` and everything that depended on it couldn't work if the project was shut down. This should fix that.
 - [ ] [Allow specifying a target container for hook execution](https://github.com/drud/ddev/issues/1038)
+- [ ] [Support ngrok to allow web access remotely](https://github.com/drud/ddev/issues/375)
 
 ## v1.10:
 - [ ] Improved instrumentation with [segment](https://segment.com/): @unn is advocating for segment as better than Sentry (or in addition to Sentry). Statistics: Monthly active users, Conversion ratio. [#1640](https://github.com/drud/ddev/issues/1640)
 - [ ] [Hook system overhaul](https://github.com/drud/ddev/issues/1372)
 - [ ] [Allow user additions to .bashrc, store bash history, copy gitconfig](https://github.com/drud/ddev/issues/926): These are intended to make it more comfortable for the user to work inside the web container.
-- [ ] [Support ngrok to allow web access remotely](https://github.com/drud/ddev/issues/375)
 - [ ] [Add "ddev mysql" command](https://github.com/drud/ddev/issues/1551)
 - [ ] [Add shutdown, poweroff, cleanup commands and hints](https://github.com/drud/ddev/issues/1588)
 - [ ] Develop an advisory board of interested users to determine product focus
 
 ## v1.11 and beyond
+- [ ] Support new [Docker Desktop on Windows redesign using WSL2](https://engineering.docker.com/2019/06/docker-hearts-wsl-2/)
 - [ ] [Rework containers to provide a "real" user inside container](https://github.com/drud/ddev/issues/1403)
 - [ ] [Provide "ddev debug dockercheck" command](https://github.com/drud/ddev/issues/1443)
 - [ ] [Allow omitting the db container](https://github.com/drud/ddev/issues/1490)
