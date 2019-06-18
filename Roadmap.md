@@ -9,14 +9,16 @@ These items are listed in loose priority order, so you can expect the top items 
 - [ ] [Manage ddev project list in ~/.ddev/global_config.yaml](https://github.com/drud/ddev/issues/642): Since the beginning of ddev `ddev list` and everything that depended on it couldn't work if the project was shut down. This should fix that.
 - [ ] [Allow specifying a target container for hook execution](https://github.com/drud/ddev/issues/1038)
 - [ ] [Support ngrok to allow web access remotely](https://github.com/drud/ddev/issues/375)
+- [ ] [Hook system overhaul](https://github.com/drud/ddev/issues/1372)
 
 ## v1.10:
 - [ ] Improved instrumentation with [segment](https://segment.com/): @unn is advocating for segment as better than Sentry (or in addition to Sentry). Statistics: Monthly active users, Conversion ratio. [#1640](https://github.com/drud/ddev/issues/1640)
-- [ ] [Hook system overhaul](https://github.com/drud/ddev/issues/1372)
+- [ ] [Add custom ddev commands](https://github.com/drud/ddev/issues/1372) - See [docksal's approach](https://docs.docksal.io/fin/custom-commands/)
 - [ ] [Allow user additions to .bashrc, store bash history, copy gitconfig](https://github.com/drud/ddev/issues/926): These are intended to make it more comfortable for the user to work inside the web container.
 - [ ] [Add "ddev mysql" command](https://github.com/drud/ddev/issues/1551)
 - [ ] [Add shutdown, poweroff, cleanup commands and hints](https://github.com/drud/ddev/issues/1588)
 - [ ] Develop an advisory board of interested users to determine product focus
+- [ ] Sign macOS binary #1626
 
 ## v1.11 and beyond
 - [ ] Support new [Docker Desktop on Windows redesign using WSL2](https://engineering.docker.com/2019/06/docker-hearts-wsl-2/)
