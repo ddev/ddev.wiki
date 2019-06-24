@@ -19,6 +19,7 @@ These items are listed in loose priority order, so you can expect the top items 
 - [ ] [Add shutdown, poweroff, cleanup commands and hints](https://github.com/drud/ddev/issues/1588)
 - [ ] Develop an advisory board of interested users to determine product focus
 - [ ] Sign macOS binary #1626
+- [ ] Make sure exposed ports are not exposed on local subnet, #1662
 
 ## v1.11 and beyond
 - [ ] Support new [Docker Desktop on Windows redesign using WSL2](https://engineering.docker.com/2019/06/docker-hearts-wsl-2/)
