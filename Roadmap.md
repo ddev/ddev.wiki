@@ -22,6 +22,7 @@ These items are listed in loose priority order, so you can expect the top items 
 - [ ] Make sure exposed ports are not exposed on local subnet, #1662
 
 ## v1.11 and beyond
+- [ ] PHP 7.4 support as soon as it is available
 - [ ] Support new [Docker Desktop on Windows redesign using WSL2](https://engineering.docker.com/2019/06/docker-hearts-wsl-2/)
 - [ ] [Rework containers to provide a "real" user inside container](https://github.com/drud/ddev/issues/1403)
 - [ ] [Provide "ddev debug dockercheck" command](https://github.com/drud/ddev/issues/1443)
