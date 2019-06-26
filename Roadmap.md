@@ -11,7 +11,7 @@ These items are listed in loose priority order, so you can expect the top items 
 - [x] [Support ngrok to allow web access remotely](https://github.com/drud/ddev/issues/375)
 - [x] [Hook system overhaul](https://github.com/drud/ddev/issues/1372)
 
-## v1.10:
+## v1.10 (planned late July 2019):
 - [ ] Improved instrumentation with [segment](https://segment.com/): @unn is advocating for segment as better than Sentry (or in addition to Sentry). Statistics: Monthly active users, Conversion ratio. [#1640](https://github.com/drud/ddev/issues/1640)
 - [ ] [Add custom ddev commands](https://github.com/drud/ddev/issues/1372) - See [docksal's approach](https://docs.docksal.io/fin/custom-commands/)
 - [ ] [Allow user additions to .bashrc, store bash history, copy gitconfig](https://github.com/drud/ddev/issues/926): These are intended to make it more comfortable for the user to work inside the web container.
