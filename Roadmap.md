@@ -2,14 +2,14 @@ This roadmap for DDEV-Local is intended to answer what we hear from our wonderfu
 
 These items are listed in loose priority order, so you can expect the top items to show up in nearer releases. We regularly fix bugs that are annoying our users, so only new features show up on this list.
 
-## v1.9:
-- [ ] [Contrib-pointers for additional Services and techniques](https://github.com/drud/ddev/issues/1474): We want to make another place for the outstanding content and pointers and applications that our users are developing. This will probably be a contrib repository for ddev.
-- [ ] [NFS Setup Security Review](#1474): More docs and improved NFS setup scripts so people can think clearly and plan carefully for how they're using NFS with ddev.
-- [ ] [Use DNS to provide name resolution when internet available](https://github.com/drud/ddev/issues/416)
-- [ ] [Manage ddev project list in ~/.ddev/global_config.yaml](https://github.com/drud/ddev/issues/642): Since the beginning of ddev `ddev list` and everything that depended on it couldn't work if the project was shut down. This should fix that.
-- [ ] [Allow specifying a target container for hook execution](https://github.com/drud/ddev/issues/1038)
-- [ ] [Support ngrok to allow web access remotely](https://github.com/drud/ddev/issues/375)
-- [ ] [Hook system overhaul](https://github.com/drud/ddev/issues/1372)
+## v1.9 (released 2019-06-26):
+- [x] [Contrib-pointers for additional Services and techniques](https://github.com/drud/ddev/issues/1474): We want to make another place for the outstanding content and pointers and applications that our users are developing. This will probably be a contrib repository for ddev.
+- [x] [NFS Setup Security Review](#1474): More docs and improved NFS setup scripts so people can think clearly and plan carefully for how they're using NFS with ddev.
+- [x] [Use DNS to provide name resolution when internet available](https://github.com/drud/ddev/issues/416)
+- [x] [Manage ddev project list in ~/.ddev/global_config.yaml](https://github.com/drud/ddev/issues/642): Since the beginning of ddev `ddev list` and everything that depended on it couldn't work if the project was shut down. This should fix that.
+- [x] [Allow specifying a target container for hook execution](https://github.com/drud/ddev/issues/1038)
+- [x] [Support ngrok to allow web access remotely](https://github.com/drud/ddev/issues/375)
+- [x] [Hook system overhaul](https://github.com/drud/ddev/issues/1372)
 
 ## v1.10:
 - [ ] Improved instrumentation with [segment](https://segment.com/): @unn is advocating for segment as better than Sentry (or in addition to Sentry). Statistics: Monthly active users, Conversion ratio. [#1640](https://github.com/drud/ddev/issues/1640)
