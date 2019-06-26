@@ -35,3 +35,4 @@
 * [v1.6.0](https://github.com/drud/ddev/milestone/40?closed=1) (NFS mounting, Chocolatey for Windows). Release [available here](https://github.com/drud/ddev/releases/tag/v1.6.0).
 * [v1.7.1](https://github.com/drud/ddev/milestone/41?closed=1) (config.local.yaml, static host ports for containers). Release [available here](https://github.com/drud/ddev/releases/tag/v1.7.1).
 * [v1.8.0](https://github.com/drud/ddev/milestone/34?closed=1) (Trusted SSL, Extra Packages, SO MANY GOODIES). Release [available here](https://github.com/drud/ddev/releases/tag/v1.8.0).
+* [v1.9.0](https://github.com/drud/ddev/milestone/35?closed=1) (DNS name resolution, ddev share, tracking stopped projects, loads-o-hooks). Release [available here](https://github.com/drud/ddev/releases/tag/v1.9.0).
