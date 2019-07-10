@@ -29,5 +29,6 @@ These items are listed in loose priority order, so you can expect the top items 
 - [ ] [Allow omitting the db container](https://github.com/drud/ddev/issues/1490)
 - [ ] Integration with newer versions of DDEV-Live as needed
 - [ ] Competitive analysis with similar products both within the spaces we usually work and outside them.
-- [ ] BoF at conferences, especially BADCamp
+- [ ] BoF at conferences, especially BADCamp, T3Con19, BADCamp
 - [ ] Improve `ddev describe` to show information about additional services, https://github.com/drud/ddev/issues/788
+- [ ] GUI! again.
