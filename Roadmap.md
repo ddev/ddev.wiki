@@ -23,6 +23,7 @@ These items are listed in loose priority order, so you can expect the top items 
 
 ## v1.11 and beyond
 - [ ] PHP 7.4 support as soon as it is available
+- [ ] Updated support of pantheon via terminus instead of undocumented API
 - [ ] Support new [Docker Desktop on Windows redesign using WSL2](https://engineering.docker.com/2019/06/docker-hearts-wsl-2/)
 - [ ] [Rework containers to provide a "real" user inside container](https://github.com/drud/ddev/issues/1403)
 - [ ] [Provide "ddev debug dockercheck" command](https://github.com/drud/ddev/issues/1443)
@@ -31,4 +32,5 @@ These items are listed in loose priority order, so you can expect the top items 
 - [ ] Competitive analysis with similar products both within the spaces we usually work and outside them.
 - [ ] BoF at conferences, especially BADCamp, T3Con19, BADCamp
 - [ ] Improve `ddev describe` to show information about additional services, https://github.com/drud/ddev/issues/788
+- [ ] Explicit support for additional CMSs, including Sulu, Shopware, Joomla, CraftCMS, 
 - [ ] GUI! again.
