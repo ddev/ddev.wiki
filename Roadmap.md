@@ -12,25 +12,29 @@ These items are listed in loose priority order, so you can expect the top items 
 - [x] [Hook system overhaul](https://github.com/drud/ddev/issues/1372)
 
 ## v1.10 (planned late July 2019):
-- [ ] Improved instrumentation with [segment](https://segment.com/): @unn is advocating for segment as better than Sentry (or in addition to Sentry). Statistics: Monthly active users, Conversion ratio. [#1640](https://github.com/drud/ddev/issues/1640)
-- [ ] [Add custom ddev commands](https://github.com/drud/ddev/issues/1372) - See [docksal's approach](https://docs.docksal.io/fin/custom-commands/)
-- [ ] [Allow user additions to .bashrc, store bash history, copy gitconfig](https://github.com/drud/ddev/issues/926): These are intended to make it more comfortable for the user to work inside the web container.
-- [ ] [Add "ddev mysql" command](https://github.com/drud/ddev/issues/1551)
-- [ ] [Add shutdown, poweroff, cleanup commands and hints](https://github.com/drud/ddev/issues/1588)
+- [x] Improved instrumentation with [segment](https://segment.com/): @unn is advocating for segment as better than Sentry (or in addition to Sentry). Statistics: Monthly active users, Conversion ratio. [#1640](https://github.com/drud/ddev/issues/1640)
+- [x] [Add custom ddev commands](https://github.com/drud/ddev/issues/1372) - See [docksal's approach](https://docs.docksal.io/fin/custom-commands/)
+- [x] [Allow user additions to .bashrc, store bash history, copy gitconfig](https://github.com/drud/ddev/issues/926): These are intended to make it more comfortable for the user to work inside the web container.
+- [x] [Add "ddev mysql" command](https://github.com/drud/ddev/issues/1551)
+- [x] [Add delete, poweroff, cleanup commands and hints](https://github.com/drud/ddev/issues/1588)
 - [ ] Develop an advisory board of interested users to determine product focus
-- [ ] Sign macOS binary #1626
-- [ ] Make sure exposed ports are not exposed on local subnet, #1662
+- [x] Sign macOS binary #1626
+- [x] Make sure exposed ports are not exposed on local subnet, #1662
+- [x] [Rework containers to provide a "real" user inside container](https://github.com/drud/ddev/issues/1403)
 
 ## v1.11 and beyond
 - [ ] PHP 7.4 support as soon as it is available
 - [ ] Updated support of pantheon via terminus instead of undocumented API
+- [ ] BoF at conferences, especially BADCamp, T3Con19, BADCamp
+- [ ] Remove obsolete support for drud-aws.
 - [ ] Support new [Docker Desktop on Windows redesign using WSL2](https://engineering.docker.com/2019/06/docker-hearts-wsl-2/)
-- [ ] [Rework containers to provide a "real" user inside container](https://github.com/drud/ddev/issues/1403)
+
+## v1.12 and beyond
+
 - [ ] [Provide "ddev debug dockercheck" command](https://github.com/drud/ddev/issues/1443)
 - [ ] [Allow omitting the db container](https://github.com/drud/ddev/issues/1490)
 - [ ] Integration with newer versions of DDEV-Live as needed
 - [ ] Competitive analysis with similar products both within the spaces we usually work and outside them.
-- [ ] BoF at conferences, especially BADCamp, T3Con19, BADCamp
 - [ ] Improve `ddev describe` to show information about additional services, https://github.com/drud/ddev/issues/788
 - [ ] Explicit support for additional CMSs, including Sulu, Shopware, Joomla, CraftCMS, 
 - [ ] GUI! again.
