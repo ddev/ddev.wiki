@@ -22,19 +22,19 @@ These items are listed in loose priority order, so you can expect the top items 
 - [x] Make sure exposed ports are not exposed on local subnet, #1662
 - [x] [Rework containers to provide a "real" user inside container](https://github.com/drud/ddev/issues/1403)
 
-## v1.11 and beyond
+## v1.11
 - [ ] PHP 7.4 support as soon as it is available
 - [ ] Updated support of pantheon via terminus instead of undocumented API
 - [ ] BoF at conferences, especially BADCamp, T3Con19, BADCamp
-- [ ] Remove obsolete support for drud-aws.
-- [ ] Support new [Docker Desktop on Windows redesign using WSL2](https://engineering.docker.com/2019/06/docker-hearts-wsl-2/)
+- [ ] [Allow omitting the db container](https://github.com/drud/ddev/issues/1490)
 
 ## v1.12 and beyond
 
 - [ ] [Provide "ddev debug dockercheck" command](https://github.com/drud/ddev/issues/1443)
-- [ ] [Allow omitting the db container](https://github.com/drud/ddev/issues/1490)
 - [ ] Integration with newer versions of DDEV-Live as needed
 - [ ] Competitive analysis with similar products both within the spaces we usually work and outside them.
 - [ ] Improve `ddev describe` to show information about additional services, https://github.com/drud/ddev/issues/788
 - [ ] Explicit support for additional CMSs, including Sulu, Shopware, Joomla, CraftCMS, 
 - [ ] GUI! again.
+- [ ] Support new [Docker Desktop on Windows redesign using WSL2](https://engineering.docker.com/2019/06/docker-hearts-wsl-2/)
+- [ ] Remove obsolete support for drud-aws.
