@@ -11,7 +11,7 @@ These items are listed in loose priority order, so you can expect the top items 
 - [x] [Support ngrok to allow web access remotely](https://github.com/drud/ddev/issues/375)
 - [x] [Hook system overhaul](https://github.com/drud/ddev/issues/1372)
 
-## v1.10 (planned late July 2019):
+## v1.10 (released 2019-08-02):
 - [x] Improved instrumentation with [segment](https://segment.com/): @unn is advocating for segment as better than Sentry (or in addition to Sentry). Statistics: Monthly active users, Conversion ratio. [#1640](https://github.com/drud/ddev/issues/1640)
 - [x] [Add custom ddev commands](https://github.com/drud/ddev/issues/1372) - See [docksal's approach](https://docs.docksal.io/fin/custom-commands/)
 - [x] [Allow user additions to .bashrc, store bash history, copy gitconfig](https://github.com/drud/ddev/issues/926): These are intended to make it more comfortable for the user to work inside the web container.
@@ -23,7 +23,7 @@ These items are listed in loose priority order, so you can expect the top items 
 - [x] [Rework containers to provide a "real" user inside container](https://github.com/drud/ddev/issues/1403)
 
 ## v1.11
-- [ ] PHP 7.4 support as soon as it is available
+- [x] PHP 7.4 support as soon as it is available
 - [ ] Updated support of pantheon via terminus instead of undocumented API
 - [ ] BoF at conferences, especially BADCamp, T3Con19, BADCamp
 - [ ] [Allow omitting the db container](https://github.com/drud/ddev/issues/1490)
