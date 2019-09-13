@@ -26,7 +26,7 @@ These items are listed in loose priority order, so you can expect the top items 
 - [x] PHP 7.4 support as soon as it is available
 - [ ] Updated support of pantheon via terminus instead of undocumented API
 - [ ] BoF at conferences, especially BADCamp, T3Con19, BADCamp
-- [ ] [Allow omitting the db container](https://github.com/drud/ddev/issues/1490)
+- [x] [Allow omitting the db container](https://github.com/drud/ddev/issues/1490)
 
 ## v1.12 and beyond
 
