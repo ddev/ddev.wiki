@@ -2,6 +2,8 @@ This roadmap for DDEV-Local is intended to answer what we hear from our wonderfu
 
 These items are listed in loose priority order, so you can expect the top items to show up in nearer releases. We regularly fix bugs that are annoying our users, so only new features show up on this list.
 
+We try to flag issues that we definitely intend to get done with the [prioritized](https://github.com/drud/ddev/issues?q=is%3Aissue+is%3Aopen+label%3APrioritized) label. If you think something is super-important, please request that it be marked "prioritized". It doesn't mean it will get tagged, but your vote absolutely counts.
+
 ## v1.9 (released 2019-06-26):
 - [x] [Contrib-pointers for additional Services and techniques](https://github.com/drud/ddev/issues/1474): We want to make another place for the outstanding content and pointers and applications that our users are developing. This will probably be a contrib repository for ddev.
 - [x] [NFS Setup Security Review](#1474): More docs and improved NFS setup scripts so people can think clearly and plan carefully for how they're using NFS with ddev.
