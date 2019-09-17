@@ -26,7 +26,7 @@ We try to flag issues that we definitely intend to get done with the [prioritize
 
 ## v1.11
 - [x] PHP 7.4 support as soon as it is available
-- [ ] BoF at conferences, especially BADCamp, T3Con19, BADCamp
+- [ ] BoF at conferences, especially BADCamp, T3Con19, Drupalcon Amsterdam
 - [x] [Allow omitting the db container](https://github.com/drud/ddev/issues/1490)
 
 ## v1.12
