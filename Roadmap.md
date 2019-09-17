@@ -33,6 +33,7 @@ These items are listed in loose priority order, so you can expect the top items 
 - [ ] Support for Magento, #1802
 - [ ] [Provide "ddev debug dockercheck" command](https://github.com/drud/ddev/issues/1443)
 - [ ] Improve `ddev describe` to show information about additional services, https://github.com/drud/ddev/issues/788
+- [ ] Custom command improvements
 
 ## v1.13 and beyond
 - [ ] Integration with newer versions of DDEV-Live as needed
