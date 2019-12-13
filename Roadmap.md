@@ -19,28 +19,33 @@ We try to flag issues that we definitely intend to get done with the [prioritize
 - [x] [Allow user additions to .bashrc, store bash history, copy gitconfig](https://github.com/drud/ddev/issues/926): These are intended to make it more comfortable for the user to work inside the web container.
 - [x] [Add "ddev mysql" command](https://github.com/drud/ddev/issues/1551)
 - [x] [Add delete, poweroff, cleanup commands and hints](https://github.com/drud/ddev/issues/1588)
-- [ ] Develop an advisory board of interested users to determine product focus
 - [x] Sign macOS binary #1626
 - [x] Make sure exposed ports are not exposed on local subnet, #1662
 - [x] [Rework containers to provide a "real" user inside container](https://github.com/drud/ddev/issues/1403)
 
-## v1.11
-- [x] PHP 7.4 support as soon as it is available
-- [ ] BoF at conferences, especially BADCamp, T3Con19, Drupalcon Amsterdam
+## v1.11 (Released 2019-09-19)
+- [x] PHP 7.4 support 
 - [x] [Allow omitting the db container](https://github.com/drud/ddev/issues/1490)
 
-## v1.12
+## v1.12 (Released 2019-12-04)
+- [x] Support for multiple versions of Oracle MySQL as well as MariaDB
+- [x] Improved WordPress support (several open WordPress bugs)
+- [x] Custom command improvements
+
+## v1.13
 - [ ] Updated support of pantheon via terminus instead of undocumented API
-- [ ] Improved WordPress support (several open WordPress bugs)
 - [ ] Support for Magento, #1802
+- [ ] Remove deprecated support for webcache
+- [ ] Develop an advisory board of interested users to determine product focus
+- [ ] Review/experimentation with GUI options
+
+## v1.14 and beyond
 - [ ] [Provide "ddev debug dockercheck" command](https://github.com/drud/ddev/issues/1443)
 - [ ] Improve `ddev describe` to show information about additional services, https://github.com/drud/ddev/issues/788
-- [ ] Custom command improvements
-
-## v1.13 and beyond
 - [ ] Integration with newer versions of DDEV-Live as needed
 - [ ] Competitive analysis with similar products both within the spaces we usually work and outside them.
 - [ ] Remove obsolete support for drud-aws.
 - [ ] Explicit support for additional CMSs, including Sulu, Shopware, Joomla, CraftCMS
 - [ ] GUI! again.
 - [ ] Explicit support new [Docker Desktop on Windows redesign using WSL2](https://engineering.docker.com/2019/06/docker-hearts-wsl-2/)
+- [ ] Deprecate one-off support for docker toolbox on Win10 Home (in favor of new docker desktop)
