@@ -49,3 +49,4 @@ We try to flag issues that we definitely intend to get done with the [prioritize
 - [ ] GUI! again.
 - [ ] Explicit support new [Docker Desktop on Windows redesign using WSL2](https://engineering.docker.com/2019/06/docker-hearts-wsl-2/)
 - [ ] Deprecate one-off support for docker toolbox on Win10 Home (in favor of new docker desktop)
+- [ ] Break apart the ddev-webserver docker image into different versions for various PHP versions, etc, in the same way that the mariadb/mysql ddev-dbserver containers are now separate, with the goal of making ddev-webserver smaller and halting its growth in size.
