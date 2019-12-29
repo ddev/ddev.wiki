@@ -33,7 +33,7 @@ We try to flag issues that we definitely intend to get done with the [prioritize
 - [x] Custom command improvements
 
 ## v1.13
-- [ ] Updated support of pantheon via terminus instead of undocumented API
+- [x] Updated support of pantheon via terminus instead of undocumented API
 - [ ] Support for Magento, #1802
 - [ ] Remove deprecated support for webcache
 - [ ] Develop an advisory board of interested users to determine product focus
