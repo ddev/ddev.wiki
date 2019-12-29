@@ -52,3 +52,4 @@ We try to flag issues that we definitely intend to get done with the [prioritize
 - [ ] Break apart the ddev-webserver docker image into different versions for various PHP versions, etc, in the same way that the mariadb/mysql ddev-dbserver containers are now separate, with the goal of making ddev-webserver smaller and halting its growth in size.
 - [ ] Improve visual appearance of docs on readthedocs; consider switching build process.
 - [ ] Improve docs tutorial so people can just start right up with it. 
+- [ ] Simplify and streamline CircleCI build/test process; consider using github actions instead.
