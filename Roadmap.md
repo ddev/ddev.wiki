@@ -34,7 +34,7 @@ We try to flag issues that we definitely intend to get done with the [prioritize
 
 ## v1.13
 - [x] Updated support of pantheon via terminus instead of undocumented API
-- [ ] Support for Magento, #1802
+- [x] Support for Magento and Magento 2, #1802
 - [x] Remove deprecated support for webcache
 - [ ] Develop an advisory board of interested users to determine product focus
 - [ ] Review/experimentation with GUI options
