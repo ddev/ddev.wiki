@@ -53,3 +53,4 @@ We try to flag issues that we definitely intend to get done with the [prioritize
 - [ ] Improve visual appearance of docs on readthedocs; consider switching build process.
 - [ ] Improve docs tutorial so people can just start right up with it. 
 - [ ] Simplify and streamline CircleCI build/test process; consider using github actions instead.
+- [ ] Consider building both developer and hardened docker images (for prod situations)
