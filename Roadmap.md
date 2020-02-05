@@ -32,20 +32,26 @@ We try to flag issues that we definitely intend to get done with the [prioritize
 - [x] Improved WordPress support (several open WordPress bugs)
 - [x] Custom command improvements
 
-## v1.13
+## v1.13 (Released 2020-02-04)
 - [x] Updated support of pantheon via terminus instead of undocumented API
 - [x] Support for Magento and Magento 2, #1802
 - [x] Remove deprecated support for webcache
 - [ ] Develop an advisory board of interested users to determine product focus
 - [ ] Review/experimentation with GUI options
 
-## v1.14 and beyond
+## v1.14
+
+- [ ] Build hardened docker images in addition to dev images
+- [ ] Support Shopware
 - [ ] [Provide "ddev debug dockercheck" command](https://github.com/drud/ddev/issues/1443)
 - [ ] Improve `ddev describe` to show information about additional services, https://github.com/drud/ddev/issues/788
-- [ ] Integration with newer versions of DDEV-Live as needed
 - [ ] Competitive analysis with similar products both within the spaces we usually work and outside them.
+
+## v1.15 and beyond
+
+- [ ] Integration with newer versions of DDEV-Live as needed
 - [ ] Remove obsolete support for drud-aws.
-- [ ] Explicit support for additional CMSs, including Sulu, Shopware, Joomla, CraftCMS
+- [ ] Explicit support for additional CMSs, including Sulu, Joomla, CraftCMS
 - [ ] GUI! again.
 - [ ] Explicit support new [Docker Desktop on Windows redesign using WSL2](https://engineering.docker.com/2019/06/docker-hearts-wsl-2/)
 - [ ] Deprecate one-off support for docker toolbox on Win10 Home (in favor of new docker desktop)
