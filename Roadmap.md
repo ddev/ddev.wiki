@@ -4,6 +4,31 @@ These items are listed in loose priority order, so you can expect the top items 
 
 We try to flag issues that we definitely intend to get done with the [prioritized](https://github.com/drud/ddev/issues?q=is%3Aissue+is%3Aopen+label%3APrioritized) label. If you think something is super-important, please request that it be marked "prioritized". It doesn't mean it will get tagged, but your vote absolutely counts.
 
+## v1.14
+
+- [ ] Build hardened docker images in addition to dev images
+- [ ] Support Shopware
+- [ ] [Provide "ddev debug dockercheck" command](https://github.com/drud/ddev/issues/1443)
+- [ ] Improve `ddev describe` to show information about additional services, https://github.com/drud/ddev/issues/788
+- [ ] Competitive analysis with similar products both within the spaces we usually work and outside them.
+
+## v1.15 and beyond
+
+- [ ] Integration with newer versions of DDEV-Live as needed
+- [ ] Remove obsolete support for drud-aws.
+- [ ] Explicit support for additional CMSs, including Sulu, Joomla, CraftCMS
+- [ ] GUI! again.
+- [ ] Explicit support new [Docker Desktop on Windows redesign using WSL2](https://engineering.docker.com/2019/06/docker-hearts-wsl-2/)
+- [ ] Deprecate one-off support for docker toolbox on Win10 Home (in favor of new docker desktop)
+- [ ] Break apart the ddev-webserver docker image into different versions for various PHP versions, etc, in the same way that the mariadb/mysql ddev-dbserver containers are now separate, with the goal of making ddev-webserver smaller and halting its growth in size.
+- [ ] Improve visual appearance of docs on readthedocs; consider switching build process.
+- [ ] Improve docs tutorial so people can just start right up with it. 
+- [ ] Simplify and streamline CircleCI build/test process; consider using github actions instead.
+- [ ] Consider building both developer and hardened docker images (for prod situations)
+
+# History of Releases
+
+
 ## v1.9 (released 2019-06-26):
 - [x] [Contrib-pointers for additional Services and techniques](https://github.com/drud/ddev/issues/1474): We want to make another place for the outstanding content and pointers and applications that our users are developing. This will probably be a contrib repository for ddev.
 - [x] [NFS Setup Security Review](#1474): More docs and improved NFS setup scripts so people can think clearly and plan carefully for how they're using NFS with ddev.
@@ -38,25 +63,3 @@ We try to flag issues that we definitely intend to get done with the [prioritize
 - [x] Remove deprecated support for webcache
 - [ ] Develop an advisory board of interested users to determine product focus
 - [ ] Review/experimentation with GUI options
-
-## v1.14
-
-- [ ] Build hardened docker images in addition to dev images
-- [ ] Support Shopware
-- [ ] [Provide "ddev debug dockercheck" command](https://github.com/drud/ddev/issues/1443)
-- [ ] Improve `ddev describe` to show information about additional services, https://github.com/drud/ddev/issues/788
-- [ ] Competitive analysis with similar products both within the spaces we usually work and outside them.
-
-## v1.15 and beyond
-
-- [ ] Integration with newer versions of DDEV-Live as needed
-- [ ] Remove obsolete support for drud-aws.
-- [ ] Explicit support for additional CMSs, including Sulu, Joomla, CraftCMS
-- [ ] GUI! again.
-- [ ] Explicit support new [Docker Desktop on Windows redesign using WSL2](https://engineering.docker.com/2019/06/docker-hearts-wsl-2/)
-- [ ] Deprecate one-off support for docker toolbox on Win10 Home (in favor of new docker desktop)
-- [ ] Break apart the ddev-webserver docker image into different versions for various PHP versions, etc, in the same way that the mariadb/mysql ddev-dbserver containers are now separate, with the goal of making ddev-webserver smaller and halting its growth in size.
-- [ ] Improve visual appearance of docs on readthedocs; consider switching build process.
-- [ ] Improve docs tutorial so people can just start right up with it. 
-- [ ] Simplify and streamline CircleCI build/test process; consider using github actions instead.
-- [ ] Consider building both developer and hardened docker images (for prod situations)
