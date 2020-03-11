@@ -7,7 +7,7 @@ We try to flag issues that we definitely intend to get done with the [prioritize
 ## v1.14
 
 - [ ] Build hardened docker images in addition to dev images
-- [ ] Support Shopware
+- [ ] Support Shopware 5 and 6
 - [ ] [Provide "ddev debug dockercheck" command](https://github.com/drud/ddev/issues/1443)
 - [ ] Improve `ddev describe` to show information about additional services, https://github.com/drud/ddev/issues/788
 - [ ] Competitive analysis with similar products both within the spaces we usually work and outside them.
