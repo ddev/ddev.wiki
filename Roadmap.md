@@ -62,4 +62,4 @@ We try to flag issues that we definitely intend to get done with the [prioritize
 - [x] Support for Magento and Magento 2, #1802
 - [x] Remove deprecated support for webcache
 - [ ] Develop an advisory board of interested users to determine product focus
-- [ ] Review/experimentation with GUI options
+- [x] Review/experimentation with GUI options [#2110](https://github.com/drud/ddev/issues/2110)
