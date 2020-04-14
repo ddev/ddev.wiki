@@ -5,15 +5,16 @@ These items are listed in loose priority order, so you can expect the top items 
 We try to flag issues that we definitely intend to get done with the [prioritized](https://github.com/drud/ddev/issues?q=is%3Aissue+is%3Aopen+label%3APrioritized) label. If you think something is super-important, please request that it be marked "prioritized". It doesn't mean it will get tagged, but your vote absolutely counts.
 
 ## v1.14
+- [x] Drupal 9 support
+- [x] Improve `ddev describe` to show information about additional services, https://github.com/drud/ddev/issues/788
+- [x] Competitive analysis with similar products both within the spaces we usually work and outside them.
+- [x] GUI evaluations
+
+## v1.15 and beyond
 
 - [ ] Build hardened docker images in addition to dev images
 - [ ] Support Shopware 5 and 6
 - [ ] [Provide "ddev debug dockercheck" command](https://github.com/drud/ddev/issues/1443)
-- [ ] Improve `ddev describe` to show information about additional services, https://github.com/drud/ddev/issues/788
-- [ ] Competitive analysis with similar products both within the spaces we usually work and outside them.
-
-## v1.15 and beyond
-
 - [ ] Integration with newer versions of DDEV-Live as needed
 - [ ] Remove obsolete support for drud-aws.
 - [ ] Explicit support for additional CMSs, including Sulu, Joomla, CraftCMS
@@ -24,10 +25,8 @@ We try to flag issues that we definitely intend to get done with the [prioritize
 - [ ] Improve visual appearance of docs on readthedocs; consider switching build process.
 - [ ] Improve docs tutorial so people can just start right up with it. 
 - [ ] Simplify and streamline CircleCI build/test process; consider using github actions instead.
-- [ ] Consider building both developer and hardened docker images (for prod situations)
 
-# History of Releases
-
+# Historical Releases
 
 ## v1.9 (released 2019-06-26):
 - [x] [Contrib-pointers for additional Services and techniques](https://github.com/drud/ddev/issues/1474): We want to make another place for the outstanding content and pointers and applications that our users are developing. This will probably be a contrib repository for ddev.
