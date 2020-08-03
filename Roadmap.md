@@ -18,7 +18,7 @@ We try to flag issues that we definitely intend to get done with the [prioritize
 - [ ] Per-project-type commands like `ddev drush`, `ddev typo3`
 - [ ] Build hardened ddev with hardened images for open-source production hosting
 
-## v1.17 and behond
+## v1.17 and beyond
 
 - [ ] Improve visual appearance of docs on readthedocs; consider switching build process.
 - [ ] Improve docs tutorial so people can just start right up with it. 
