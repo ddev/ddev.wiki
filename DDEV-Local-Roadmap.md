@@ -7,21 +7,20 @@ We try to flag issues that we definitely intend to get done with the [prioritize
 
 ## v1.16
 
-- [ ] Docker mutagen caching support on macOS
-- [ ] Support Shopware 5 and 6
-- [ ] [Provide "ddev debug dockercheck" command](https://github.com/drud/ddev/issues/1443)
-- [ ] Remove one-off support for docker toolbox on Win10 Home (in favor of new docker desktop)
-- [ ] Remove apache-cgi webserver_type
+- [ ] Support Shopware 6
+- [x] Remove support for docker toolbox on Win10 Home (in favor of new docker desktop)
+- [x] Remove apache-cgi webserver_type
 - [ ] Remove nginx snippet support (.ddev/nginx)
-- [ ] Implement automated testing for WSL2 projects
-- [ ] Global --root and --project flags (#2128)
-- [ ] Per-project-type commands like `ddev drush`, `ddev typo3`
+- [x] Per-project-type commands like `ddev drush`, `ddev typo3`
 - [ ] Build hardened ddev with hardened images for open-source production hosting
 
 ## v1.17 and beyond
 
 - [ ] Improve visual appearance of docs on readthedocs; consider switching build process.
+- [ ] Global --root and --project flags (#2128)
+- [ ] [Provide "ddev debug dockercheck" command](https://github.com/drud/ddev/issues/1443)
 - [ ] Improve docs tutorial so people can just start right up with it. 
+- [ ] Implement automated testing for WSL2 projects
 - [ ] Explicit support for additional CMSs, including Sulu, Joomla, CraftCMS
 - [ ] GUI! again.
 
