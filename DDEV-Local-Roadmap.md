@@ -5,14 +5,6 @@ These items are listed in loose priority order, so you can expect the top items 
 We try to flag issues that we definitely intend to get done with the [prioritized](https://github.com/drud/ddev/issues?q=is%3Aissue+is%3Aopen+label%3APrioritized) label. If you think something is super-important, please request that it be marked "prioritized". It doesn't mean it will get tagged, but your vote absolutely counts.
 
 
-## v1.16
-
-- [ ] Support Shopware 6
-- [x] Remove support for docker toolbox on Win10 Home (in favor of new docker desktop)
-- [x] Remove apache-cgi webserver_type
-- [ ] Remove nginx snippet support (.ddev/nginx)
-- [x] Per-project-type commands like `ddev drush`, `ddev typo3`
-- [ ] Build hardened ddev with hardened images for open-source production hosting
 
 ## v1.17 and beyond
 
@@ -78,3 +70,12 @@ We try to flag issues that we definitely intend to get done with the [prioritize
 - [x] zsh completions
 - [x] MariaDB 10.5 support
 - [x] Remove obsolete support for drud-aws.
+
+## v1.16
+
+- [x] Support Shopware 6
+- [x] Remove support for docker toolbox on Win10 Home (in favor of new docker desktop)
+- [x] Remove apache-cgi webserver_type
+- [ ] Remove nginx snippet support (.ddev/nginx)
+- [x] Per-project-type commands like `ddev drush`, `ddev typo3`
+- [x] Build hardened ddev with hardened images for open-source production hosting
